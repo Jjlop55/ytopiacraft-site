@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-  <title>YtopiaCraft 3.0 — Гриф и Анархия 1.20.1+</title>
+  <title>YtopiaCraft 3.0 — Место, которое есть | 1.20.1+</title>
   <meta name="theme-color" content="#0b0f17">
   <style>
     :root {
@@ -65,7 +65,6 @@
       z-index: 1200; transition: width 0.08s linear;
     }
 
-    /* Умная компактная шапка */
     header {
       position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
       background: rgba(11, 15, 23, 0.88);
@@ -74,10 +73,7 @@
       transition: transform 0.32s cubic-bezier(.22, 1, .36, 1), opacity 0.28s ease;
       will-change: transform;
     }
-    header.nav-hidden {
-      transform: translateY(-105%);
-      opacity: 0;
-    }
+    header.nav-hidden { transform: translateY(-105%); opacity: 0; }
     .nav-inner {
       max-width: 1180px; margin: 0 auto; padding: 8px 16px;
       display: flex; align-items: center; justify-content: space-between; gap: 10px;
@@ -124,7 +120,6 @@
       position: relative; z-index: 1;
     }
 
-    /* Hero */
     .hero {
       padding: 94px 0 48px;
       display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); gap: 30px; align-items: center;
@@ -151,11 +146,15 @@
 
     h1 {
       font-size: clamp(29px, 5vw, 52px); line-height: 1.08; font-weight: 900;
-      letter-spacing: -0.02em; margin-bottom: 15px; word-break: break-word;
+      letter-spacing: -0.02em; margin-bottom: 14px; word-break: break-word;
     }
     .grad-text {
       background: linear-gradient(120deg, var(--emerald) 10%, var(--diamond) 55%, #60a5fa 95%);
       -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    .hero-motto {
+      font-size: 14.5px; color: var(--diamond); font-weight: 700; margin-bottom: 10px;
+      letter-spacing: 0.01em;
     }
     .hero-sub { font-size: 15.5px; color: var(--dim); max-width: 560px; margin-bottom: 22px; }
 
@@ -195,7 +194,6 @@
     .btn-tg { border-color: rgba(56, 189, 248, 0.35); border-bottom-color: #0284c7; color: #7dd3fc; }
     .btn-ds { border-color: rgba(99, 102, 241, 0.38); border-bottom-color: #4f46e5; color: #a5b4fc; }
 
-    /* Интерактивная 3D-карточка в стиле майн-блока */
     .tilt-card {
       position: relative;
       background: var(--bg-card);
@@ -241,7 +239,6 @@
     .stat-val { font-size: 17.5px; font-weight: 900; color: var(--emerald); word-break: break-word; }
     .stat-lbl { font-size: 11.5px; color: var(--dim); margin-top: 2px; }
 
-    /* Анимации появления при скролле */
     section { padding: 52px 0; }
     .reveal {
       opacity: 0; transform: translateY(42px) scale(0.96);
@@ -271,12 +268,12 @@
 
     .feat-icon {
       width: 42px; height: 42px; border-radius: 10px;
-      display: flex; align-items: center; justify-content: center; font-size: 21px;
-      background: var(--diamond-soft); border: 1px solid rgba(56,189,248,0.3);
+      display: flex; align-items: center; justify-content: center;
+      background: var(--diamond-soft); border: 1px solid rgba(56,189,248,0.3); color: var(--diamond);
       margin-bottom: 11px; transition: transform 0.25s cubic-bezier(.2,.9,.3,1);
     }
-    .feat-icon.green { background: var(--emerald-soft); border-color: rgba(34,197,94,0.35); }
-    .feat-icon.amber { background: var(--amber-soft); border-color: rgba(251,191,36,0.35); }
+    .feat-icon.green { background: var(--emerald-soft); border-color: rgba(34,197,94,0.35); color: var(--emerald); }
+    .feat-icon.amber { background: var(--amber-soft); border-color: rgba(251,191,36,0.35); color: var(--amber); }
     .tilt-card:hover .feat-icon { transform: scale(1.14) rotate(-6deg); }
     .card-title { font-size: 16px; font-weight: 800; margin-bottom: 6px; }
     .card-text { font-size: 13.5px; color: var(--dim); }
@@ -304,10 +301,26 @@
     .price-tag span { font-size: 12.5px; color: var(--dim); font-weight: 600; }
     .perk-list { list-style: none; display: flex; flex-direction: column; gap: 6px; font-size: 13px; color: var(--dim); }
     .perk-list li { display: flex; align-items: flex-start; gap: 7px; }
-    .perk-list li::before { content: "◆"; color: var(--emerald); font-size: 11px; margin-top: 2px; }
+    .perk-list li::before { content: "▪"; color: var(--emerald); font-size: 13px; line-height: 1.2; }
     .tier-badge { display: inline-block; font-size: 10.5px; font-weight: 800; padding: 3px 8px; border-radius: 6px; margin-bottom: 8px; }
 
-    /* Блок команд */
+    /* Точные цвета донатов как на сервере (UtopiaDonate) */
+    .mc-terria {
+      background: linear-gradient(90deg, #8D99AE, #BF7C3A, #FCD366);
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+      font-weight: 900; letter-spacing: 0.04em;
+    }
+    .mc-mindery {
+      background: linear-gradient(90deg, #e07a5f, #f4a261, #2a9d8f, #48cae4);
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+      font-weight: 900; letter-spacing: 0.04em;
+    }
+    .mc-factoria {
+      background: linear-gradient(90deg, #9d4edd, #3656FF, #4CC9F0, #A0E5FF);
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+      font-weight: 900; letter-spacing: 0.04em;
+    }
+
     .cmd-pill {
       display: inline-block; font-family: "JetBrains Mono", Consolas, monospace;
       font-size: 12.5px; font-weight: 700; color: var(--diamond);
@@ -315,7 +328,6 @@
       padding: 2px 7px; border-radius: 6px; margin-bottom: 6px;
     }
 
-    /* Чекер модов */
     .mod-checker {
       background: var(--bg-card); border: 1px solid var(--border); border-radius: 14px; padding: 18px;
     }
@@ -334,7 +346,6 @@
     .mod-allow { background: rgba(34, 197, 94, 0.13); color: var(--emerald); border: 1px solid rgba(34, 197, 94, 0.3); }
     .mod-ban { background: rgba(244, 63, 94, 0.13); color: var(--red); border: 1px solid rgba(244, 63, 94, 0.3); }
 
-    /* FAQ */
     .faq-list { display: flex; flex-direction: column; gap: 10px; }
     .faq-item {
       background: var(--bg-card); border: 1px solid var(--border); border-radius: 13px; overflow: hidden;
@@ -354,7 +365,6 @@
     }
     .faq-item.open .faq-a { max-height: 280px; padding: 0 18px 16px; }
 
-    /* Модальное окно */
     #detail-modal {
       display: none; position: fixed; inset: 0; z-index: 2500;
       background: rgba(6, 9, 15, 0.8); backdrop-filter: blur(8px);
@@ -412,7 +422,7 @@
         <a href="#arsenal" class="nav-link">Донат и Артефакты</a>
         <a href="#commands" class="nav-link">Команды</a>
         <a href="#mods" class="nav-link">Моды</a>
-        <a href="#community" class="nav-link">ТГ / ДС</a>
+        <a href="#community" class="nav-link">ТГ и ДС</a>
       </nav>
       <button class="nav-cta" onclick="copyIP(event)">Скопировать IP</button>
     </div>
@@ -423,7 +433,8 @@
     <section class="hero">
       <div>
         <div class="status-pill"><span class="pulse-dot"></span> Сервер онлайн • Версия 1.20.1+</div>
-        <h1>Гриф и Анархия <span class="grad-text">нового уровня</span></h1>
+        <div class="hero-motto">Утопия — это место, которого нет. А мы —</div>
+        <h1>YtopiaCraft: <span class="grad-text">место, которое есть</span></h1>
         <p class="hero-sub">
           Изумрудная экономика, алмазное PvP, кастомные 16×16 тотемы и Крылья Древнего Лорда, боевые трапки, умные аирдропы с ростом лута от онлайна и голосовой чат PlasmoVoice.
         </p>
@@ -432,33 +443,33 @@
             <span class="ip-code">ytopiacraft.proximamp.com</span>
             <span class="ip-copy-tag">КОПИРОВАТЬ</span>
           </div>
-          <a href="https://t.me/YtopiaCraft" target="_blank" rel="noopener" class="btn-ghost btn-tg">✈️ Telegram</a>
-          <a href="https://discord.gg/xKK7fKfhTT" target="_blank" rel="noopener" class="btn-ghost btn-ds">💬 Discord</a>
-          <a href="https://drive.google.com/file/d/1icVSiyEErpSIvsxLy_FHRgY-TrAbUE65/view?usp=drivesdk" target="_blank" rel="noopener" class="btn-ghost">📜 Правила</a>
+          <a href="https://t.me/YtopiaCraft" target="_blank" rel="noopener" class="btn-ghost btn-tg">Telegram</a>
+          <a href="https://discord.gg/xKK7fKfhTT" target="_blank" rel="noopener" class="btn-ghost btn-ds">Discord</a>
+          <a href="https://drive.google.com/file/d/1icVSiyEErpSIvsxLy_FHRgY-TrAbUE65/view?usp=drivesdk" target="_blank" rel="noopener" class="btn-ghost">Документация</a>
         </div>
       </div>
 
       <div>
-        <div class="tilt-card clickable" data-tilt onclick="openDetail('О сервере YtopiaCraft 3.0', 'Сервер работает на оптимизированном ядре с поддержкой клиентов 1.20.1+. На спавне тебя ждут Скупщик, Аукцион, Донат-Магазин за Эфир, анимированные кейсы и путеводитель /help.')">
-          <div class="sec-tag">Обзор YtopiaCraft 3.0</div>
-          <div class="card-title" style="font-size: 19px;">Кубический мир без скуки</div>
-          <p class="card-text">Наводи курсор на блоки и нажимай на любую карточку — всё интерактивно.</p>
+        <div class="tilt-card clickable" data-tilt onclick="openDetail('О сервере YtopiaCraft 3.0', 'Место, которое есть: честный гриф на 1.20.1+. На спавне работают Скупщик, Аукцион, Донат-Магазин за Эфир, анимированные кейсы и путеводитель /help.')">
+          <div class="sec-tag">Почему сюда заходят</div>
+          <div class="card-title" style="font-size: 19px;">Живой гриф без искусственных рамок</div>
+          <p class="card-text">Наводи мышку на карточки и кликай, чтобы раскрыть детали каждой механики.</p>
           <div class="stat-grid">
-            <div class="stat-mini" onclick="event.stopPropagation(); openDetail('Версия входа: 1.20.1+', 'Поддерживается вход с версий Minecraft Java Edition 1.20.1+ (вплоть до 1.21.1). Ресурспак загружается автоматически при заходе.')">
-              <div class="stat-val">1.20.1+</div>
-              <div class="stat-lbl">Поддержка версий</div>
+            <div class="stat-mini" onclick="event.stopPropagation(); openDetail('Старт без доната (0 ₽)', 'Весь топ-шмот, привилегии (через Донат-кейсы), тотемы, сферы и Крылья Древнего Лорда можно добыть игровым путём через Эфир, аирдропы и Скупщика!')">
+              <div class="stat-val">0 ₽</div>
+              <div class="stat-lbl">Топ-шмот добывается в игре</div>
             </div>
-            <div class="stat-mini" onclick="event.stopPropagation(); openDetail('Аирдропы и Ивенты', '8+ типов аирдропов и ивентов: от Мирного и PvP-лута до Мифического. Чем больше онлайн — тем жирнее сундуки и выше шанс на редкие артефакты!')">
-              <div class="stat-val" style="color:var(--diamond);">8+</div>
-              <div class="stat-lbl">Ивентов и дропов</div>
+            <div class="stat-mini" onclick="event.stopPropagation(); openDetail('Лут от онлайна (×2–×4)', 'Чем больше игроков на сервере, тем жирнее аирдропы: больше заполненных слотов, выше стаки ресурсов и повышенный шанс на мифические артефакты!')">
+              <div class="stat-val" style="color:var(--diamond);">×2–×4</div>
+              <div class="stat-lbl">Рост лута в аирдропах</div>
             </div>
-            <div class="stat-mini" onclick="event.stopPropagation(); openDetail('Артефакты и Трапки', '4 уникальных тотема в 16×16 пиксель-арте (крафтятся в наковальне), Крылья Древнего Лорда и 3 боевые трапки.')">
-              <div class="stat-val" style="color:var(--amber);">3 + 4</div>
-              <div class="stat-lbl">Трапки и тотемы</div>
+            <div class="stat-mini" onclick="event.stopPropagation(); openDetail('Кастом 16×16 + Ковка', 'Уникальные тотемы можно скрещивать в наковальне до Мифического Тотема Владыки (+5 сердец), а трапки и крылья имеют свой ванильный пиксель-арт.')">
+              <div class="stat-val" style="color:var(--amber);">16×16</div>
+              <div class="stat-lbl">Крафт и пиксель-арт</div>
             </div>
-            <div class="stat-mini" onclick="event.stopPropagation(); openDetail('PlasmoVoice и Диски', 'Голосовой чат рядом с игроками и музыкальные пластинки с подборкой треков для базы и спавна.')">
+            <div class="stat-mini" onclick="event.stopPropagation(); openDetail('Живое комьюнити 1.20.1+', 'PlasmoVoice прямо в игре, кастомные музыкальные пластинки, клановые войны, проверки под видеозапись и защита спавна.')">
               <div class="stat-val" style="color:var(--blue);">Voice</div>
-              <div class="stat-lbl">PlasmoVoice и музыка</div>
+              <div class="stat-lbl">Голос, кланы и музыка</div>
             </div>
           </div>
           <div class="card-hint">Кликни для подробностей →</div>
@@ -466,7 +477,7 @@
       </div>
     </section>
 
-    <!-- БЫСТРЫЙ СТАРТ (3 ШАГА) -->
+    <!-- БЫСТРЫЙ СТАРТ -->
     <section id="start" class="reveal">
       <div class="sec-head">
         <div class="sec-tag">Быстрый старт</div>
@@ -474,19 +485,25 @@
       </div>
       <div class="grid-3">
         <div class="tilt-card stagger-item clickable" data-tilt onclick="copyIP(event)">
-          <div class="feat-icon green">⛏️</div>
+          <div class="feat-icon green">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+          </div>
           <div class="card-title">1. Заходи на 1.20.1+</div>
           <p class="card-text">Копируй адрес <strong>ytopiacraft.proximamp.com</strong> и заходи с любой версии 1.20.1+.</p>
           <div class="card-hint">Скопировать IP →</div>
         </div>
         <div class="tilt-card stagger-item clickable" data-tilt onclick="openDetail('Прими ресурспак при входе', 'Чтобы видеть кастомные 16×16 тотемы, Крылья Древнего Лорда и трапки, нажми «Да» в окне загрузки ресурсов при подключении.')">
-          <div class="feat-icon">🎨</div>
+          <div class="feat-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+          </div>
           <div class="card-title">2. Включи ресурспак</div>
           <p class="card-text">Нажми «Да» при входе — клиент сам скачает кастомные 16×16 текстуры тотемов и трапок.</p>
           <div class="card-hint">Как проверить →</div>
         </div>
         <div class="tilt-card stagger-item clickable" data-tilt onclick="openDetail('Старт на спавне', 'Забирай стартовый /free, открывай путеводитель /help, прыгай в случайную точку мира через /rtp и заходи к Скупщику (/seller) на спавне.')">
-          <div class="feat-icon amber">🚀</div>
+          <div class="feat-icon amber">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          </div>
           <div class="card-title">3. Развивайся и воюй</div>
           <p class="card-text">Забирай <strong>/free</strong>, лети в <strong>/rtp</strong>, фарми <strong>Эфир</strong> и лутай аирдропы!</p>
           <div class="card-hint">Советы новичкам →</div>
@@ -502,38 +519,50 @@
         <p class="sec-desc">Нажимай на карточки, чтобы узнать детали работы каждой системы.</p>
       </div>
       <div class="grid-3">
-        <div class="tilt-card stagger-item clickable" data-tilt onclick="openDetail('Авторские 16×16 текстуры', 'Чёткий ванильный пиксель-арт без модового мыла: 4 тотема, Крылья Древнего Лорда и 3 рунические трапки.')">
-          <div class="feat-icon green">🗿</div>
+        <div class="tilt-card stagger-item clickable" data-tilt onclick="openDetail('Авторские 16×16 текстуры', 'Чёткий ванильный пиксель-арт: 4 тотема, Крылья Древнего Лорда и 3 рунические трапки.')">
+          <div class="feat-icon green">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/></svg>
+          </div>
           <div class="card-title">Пиксель-арт 16×16</div>
           <p class="card-text">Собственные текстуры тотемов, элитры и трапок — всё как в настоящем Майнкрафте.</p>
           <div class="card-hint">Подробнее →</div>
         </div>
         <div class="tilt-card stagger-item clickable" data-tilt onclick="openDetail('Умные Аирдропы (UtopiaAirScale)', 'Базово выпадает половина сундука полезных ресурсов. Чем выше онлайн, тем больше слотов заполняется, растут стаки и шанс на мифик!')">
-          <div class="feat-icon">📦</div>
+          <div class="feat-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+          </div>
           <div class="card-title">Аирдропы от онлайна</div>
           <p class="card-text">Больше игроков онлайн — жирнее сундуки, больше стаков и выше шанс на топ-дроп.</p>
           <div class="card-hint">Подробнее →</div>
         </div>
-        <div class="tilt-card stagger-item clickable" data-tilt onclick="openDetail('Две валюты: Монеты ($) и Эфир (🔥)', 'Монеты ($) зарабатываются у Скупщика (/seller) и на Аукционе (/ah). Эфир (🔥) нужен для Донат-Магазина (/shop) — его можно добыть в Эфирных кейсах или обменять у Трейдера на спавне.')">
-          <div class="feat-icon amber">🔥</div>
+        <div class="tilt-card stagger-item clickable" data-tilt onclick="openDetail('Две валюты: Монеты и Эфир', 'Монеты ($) зарабатываются у Скупщика (/seller) и на Аукционе (/ah). Эфир нужен для Донат-Магазина (/shop) — его можно добыть в Эфирных кейсах или обменять у Трейдера на спавне.')">
+          <div class="feat-icon amber">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M9.5 9.5h4a1.5 1.5 0 0 1 0 3h-3a1.5 1.5 0 0 0 0 3h4"/></svg>
+          </div>
           <div class="card-title">Монеты и Эфир</div>
           <p class="card-text">Продавай ресурсы Скупщику за монеты, меняй монеты на Эфир и покупай артефакты в /shop.</p>
           <div class="card-hint">Как работает экономика →</div>
         </div>
         <div class="tilt-card stagger-item clickable" data-tilt onclick="openDetail('Голос и Кастом-Диски', 'PlasmoVoice позволяет общаться голосом рядом, а музыкальные пластинки с треками не ломаются на спавне и радуют базу.')">
-          <div class="feat-icon green">🎙️</div>
+          <div class="feat-icon green">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="22"/></svg>
+          </div>
           <div class="card-title">PlasmoVoice и Диски</div>
           <p class="card-text">Живой голосовой чат и кастомные музыкальные пластинки.</p>
           <div class="card-hint">Подробнее →</div>
         </div>
         <div class="tilt-card stagger-item clickable" data-tilt onclick="openDetail('Честная игра и Защита', 'Античит, защита от спама стрелами и лагов на спавне, видеозапись любых проверок на читы и апелляции в Discord.')">
-          <div class="feat-icon">🛡️</div>
+          <div class="feat-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
           <div class="card-title">Защита и Анти-лаг</div>
           <p class="card-text">Стабильный TPS без лаг-машин, честные проверки под видеозапись.</p>
           <div class="card-hint">Подробнее →</div>
         </div>
         <div class="tilt-card stagger-item clickable" data-tilt onclick="openDetail('Кланы и Базы', 'Создай свой клан (/clan), захватывай территории, строй базы с приватами и ходи в рейды на PvP-аренах и автошахте.')">
-          <div class="feat-icon amber">🏰</div>
+          <div class="feat-icon amber">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M14.5 17.5L3 6V3h3l11.5 11.5"/><path d="M13 19l6-6"/><path d="M16 16l4 4"/><path d="M19 21l2-2"/></svg>
+          </div>
           <div class="card-title">Кланы и PvP-арены</div>
           <p class="card-text">Клановые войны, приваты и сражения на специальных аренах и автошахте.</p>
           <div class="card-hint">Подробнее →</div>
@@ -550,17 +579,17 @@
       </div>
 
       <div class="tabs">
-        <button class="tab-btn active" onclick="switchTab(this, 'tab-donate')">👑 Привилегии</button>
-        <button class="tab-btn" onclick="switchTab(this, 'tab-cases')">🎁 Кейсы</button>
-        <button class="tab-btn" onclick="switchTab(this, 'tab-totems')">🗿 Тотемы и Крылья</button>
-        <button class="tab-btn" onclick="switchTab(this, 'tab-traps')">🕸️ Трапки</button>
+        <button class="tab-btn active" onclick="switchTab(this, 'tab-donate')">Привилегии</button>
+        <button class="tab-btn" onclick="switchTab(this, 'tab-cases')">Кейсы</button>
+        <button class="tab-btn" onclick="switchTab(this, 'tab-totems')">Тотемы и Крылья</button>
+        <button class="tab-btn" onclick="switchTab(this, 'tab-traps')">Трапки</button>
       </div>
 
       <div id="tab-donate" class="tab-panel active">
         <div class="grid-3">
-          <div class="tilt-card stagger-item clickable" data-tilt onclick="openDetail('Привилегия TERRIA (99 ₽)', 'Команды: /feed, /craft, /hat, /near, /kit terria, цветной чат (&a, &b...) и 4 точки дома.')">
-            <span class="tier-badge" style="background: rgba(34,197,94,0.16); color: var(--emerald);">СТАРТ</span>
-            <div class="card-title">TERRIA</div>
+          <div class="tilt-card stagger-item clickable" data-tilt style="border-color: rgba(252,211,102,0.38); border-bottom-color: #BF7C3A;" onclick="openDetail('Привилегия TERRIA (99 ₽)', 'Команды: /feed, /craft, /hat, /near, /kit terria, цветной чат (&a, &b...) и 4 точки дома.')">
+            <span class="tier-badge" style="background: rgba(252,211,102,0.16); color: #FCD366; border: 1px solid rgba(252,211,102,0.35);">СТАРТ</span>
+            <div class="card-title mc-terria" style="font-size:20px;">TERRIA</div>
             <div class="price-tag">99 ₽ <span>/ привилегия</span></div>
             <ul class="perk-list">
               <li><code>/feed</code>, <code>/craft</code>, <code>/hat</code></li>
@@ -570,9 +599,9 @@
             </ul>
             <div class="card-hint">Подробнее →</div>
           </div>
-          <div class="tilt-card stagger-item clickable" data-tilt onclick="openDetail('Привилегия MINDERY (169 ₽)', 'Всё из TERRIA + /heal, /ec (эндер-сундук в любом месте), /ptime, /pweather, /kit mindery (незеритовый набор), форматирование чата и 6 точек дома.')">
-            <span class="tier-badge" style="background: rgba(56,189,248,0.18); color: var(--diamond);">ПОПУЛЯРНЫЙ</span>
-            <div class="card-title">MINDERY</div>
+          <div class="tilt-card stagger-item clickable" data-tilt style="border-color: rgba(72,202,228,0.42); border-bottom-color: #2a9d8f;" onclick="openDetail('Привилегия MINDERY (169 ₽)', 'Всё из TERRIA + /heal, /ec (эндер-сундук в любом месте), /ptime, /pweather, /kit mindery (незеритовый набор), форматирование чата и 6 точек дома.')">
+            <span class="tier-badge" style="background: rgba(72,202,228,0.16); color: #48cae4; border: 1px solid rgba(72,202,228,0.38);">ПОПУЛЯРНЫЙ</span>
+            <div class="card-title mc-mindery" style="font-size:20px;">MINDERY</div>
             <div class="price-tag">169 ₽ <span>/ оптимальный выбор</span></div>
             <ul class="perk-list">
               <li>Все возможности TERRIA</li>
@@ -582,9 +611,9 @@
             </ul>
             <div class="card-hint">Подробнее →</div>
           </div>
-          <div class="tilt-card stagger-item clickable" data-tilt style="border-color: rgba(56,189,248,0.38);" onclick="openDetail('Привилегия FACTORIA (319 ₽)', 'Всё из MINDERY + /fly (полёт), /repair all (починка всей экипировки), /nick, /invsee, /kit factoria, вход на полный сервер и 9 точек дома.')">
-            <span class="tier-badge" style="background: rgba(251,191,36,0.2); color: var(--amber);">МАКСИМУМ</span>
-            <div class="card-title">FACTORIA</div>
+          <div class="tilt-card stagger-item clickable" data-tilt style="border-color: rgba(76,201,240,0.48); border-bottom-color: #7209B7;" onclick="openDetail('Привилегия FACTORIA (319 ₽)', 'Всё из MINDERY + /fly (полёт), /repair all (починка всей экипировки), /nick, /invsee, /kit factoria, вход на полный сервер и 9 точек дома.')">
+            <span class="tier-badge" style="background: rgba(114,9,183,0.22); color: #A0E5FF; border: 1px solid rgba(76,201,240,0.42);">МАКСИМУМ</span>
+            <div class="card-title mc-factoria" style="font-size:20px;">FACTORIA</div>
             <div class="price-tag">319 ₽ <span>/ топ привилегия</span></div>
             <ul class="perk-list">
               <li>Все возможности MINDERY</li>
@@ -600,19 +629,25 @@
       <div id="tab-cases" class="tab-panel">
         <div class="grid-3">
           <div class="tilt-card clickable" data-tilt onclick="openDetail('Донат-Кейс', 'Шансы на 30 дней: Terria — 70%, Mindery — 20%, Factoria — 10%. 3D-анимация открытия на спавне.')">
-            <div class="feat-icon amber">👑</div>
+            <div class="feat-icon amber">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M2 20h20L19 8l-5 5-2-7-2 7-5-5-3 12z"/></svg>
+            </div>
             <div class="card-title">Донат-Кейс</div>
             <p class="card-text">Terria (70%), Mindery (20%) и Factoria (10%) на 30 дней.</p>
             <div class="card-hint">Шансы →</div>
           </div>
           <div class="tilt-card clickable" data-tilt onclick="openDetail('Валютный Кейс', 'Награды: 5,000$ (50%), 25,000$ (32%), 75,000$ (15%) и Джекпот 250,000$ (3%).')">
-            <div class="feat-icon green">💰</div>
+            <div class="feat-icon green">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="3"/></svg>
+            </div>
             <div class="card-title">Валютный Кейс</div>
             <p class="card-text">От 5,000$ до Джекпота в 250,000$ на развитие и аукцион.</p>
             <div class="card-hint">Шансы →</div>
           </div>
           <div class="tilt-card clickable" data-tilt onclick="openDetail('Эфирный Кейс', 'Эфир для /shop: 50 (45%), 150 (30%), 300 (15%), 750 (7%) и Джекпот 1,500 Эфира (3%).')">
-            <div class="feat-icon">🔥</div>
+            <div class="feat-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="12 2 15 9 22 9 16.5 14 18.5 21 12 17 5.5 21 7.5 14 2 9 9 9 12 2"/></svg>
+            </div>
             <div class="card-title">Эфирный Кейс</div>
             <p class="card-text">Эфир для донат-магазина /shop: до 1,500 Эфира за раз.</p>
             <div class="card-hint">Шансы →</div>
@@ -623,25 +658,33 @@
       <div id="tab-totems" class="tab-panel">
         <div class="grid-4">
           <div class="tilt-card clickable" data-tilt onclick="openDetail('Амулет Титановой Цитадели', '180 Эфира в /shop. В левой руке: +6 HP (+3 сердца), Сопротивление II, Сытость I, Замедление II. Соедини с Амулетом Быстрого Ветра в наковальне!')">
-            <div class="feat-icon">🛡️</div>
+            <div class="feat-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
             <div class="card-title">Титановой Цитадели</div>
             <p class="card-text">+6 HP, Сопротивление II, Сытость I, Замедление II.</p>
             <div class="card-hint">Крафт →</div>
           </div>
           <div class="tilt-card clickable" data-tilt onclick="openDetail('Амулет Быстрого Ветра', '160 Эфира в /shop. В левой руке: Скорость II и Ночное зрение I. Основа для ковки Эпического тотема.')">
-            <div class="feat-icon green">💨</div>
+            <div class="feat-icon green">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M9.59 4.59A2 2 0 1 1 11 8H2m10.59 11.41A2 2 0 1 0 14 16H2m15.73-8.27A2.5 2.5 0 1 1 19.5 12H2"/></svg>
+            </div>
             <div class="card-title">Быстрого Ветра</div>
             <p class="card-text">Скорость II и Ночное зрение I в левой руке.</p>
             <div class="card-hint">Крафт →</div>
           </div>
           <div class="tilt-card clickable" data-tilt onclick="openDetail('Эпический Тотем Стража Края', '340 Эфира в /shop или крафт. +6 HP, Скорость II, Сопротивление II, Спешка I, Сытость I, Ночное зрение I.')">
-            <div class="feat-icon">🔮</div>
+            <div class="feat-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="3"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3"/></svg>
+            </div>
             <div class="card-title">Тотем Стража Края</div>
             <p class="card-text">+6 HP, Скорость II, Сопротивление II, Спешка I.</p>
             <div class="card-hint">Крафт →</div>
           </div>
           <div class="tilt-card clickable" data-tilt onclick="openDetail('Мифический Тотем Владыки', '680 Эфира в /shop или ковка из 2 Эпических. +10 HP (+5 сердец), Скорость II, Сопротивление III, Огнестойкость, Сытость.')">
-            <div class="feat-icon amber">🩸</div>
+            <div class="feat-icon amber">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="12 2 19 21 12 17 5 21 12 2"/></svg>
+            </div>
             <div class="card-title">Тотем Владыки</div>
             <p class="card-text">+10 HP (+5 сердец), Сопротивление III, Огнестойкость.</p>
             <div class="card-hint">Статы →</div>
@@ -649,7 +692,7 @@
         </div>
         <div style="margin-top:14px;">
           <div class="tilt-card clickable" data-tilt onclick="openDetail('Крылья Древнего Лорда', 'Неразрушимая элитра (400 Эфира в /shop или дроп с аирдропов). Защита IV, +5.0 Макс. Здоровья и +2.0 Брони при надевании.')">
-            <div class="card-title" style="color:var(--diamond);">🪽 Крылья Древнего Лорда (Элитра)</div>
+            <div class="card-title" style="color:var(--diamond);">Крылья Древнего Лорда (Элитра)</div>
             <p class="card-text">Неразрушимые крылья с Защитой IV, +5.0 Макс. Здоровья и +2.0 Брони при надевании.</p>
             <div class="card-hint">Где достать →</div>
           </div>
@@ -659,19 +702,25 @@
       <div id="tab-traps" class="tab-panel">
         <div class="grid-3">
           <div class="tilt-card clickable" data-tilt onclick="openDetail('Летняя Трапка (80 Эфира)', 'Активируется по ПКМ под себя на 35 секунд (плачущий обсидиан с окном сверху). Даёт владельцу Регенерацию II на 5 сек.')">
-            <div class="feat-icon amber">☀️</div>
+            <div class="feat-icon amber">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/></svg>
+            </div>
             <div class="card-title" style="color:var(--amber);">Летняя Трапка</div>
             <p class="card-text">35 секунд удержания + Регенерация II владельцу.</p>
             <div class="card-hint">Механика →</div>
           </div>
           <div class="tilt-card clickable" data-tilt onclick="openDetail('Трапка Повержения (50 Эфира)', 'Активируется по ПКМ на 30 секунд. Чернитовая коробка: накладывает Слабость II и Замедление II на врагов.')">
-            <div class="feat-icon">🔥</div>
+            <div class="feat-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            </div>
             <div class="card-title" style="color:var(--red);">Трапка Повержения</div>
             <p class="card-text">30 секунд + Слабость II и Замедление II врагам.</p>
             <div class="card-hint">Механика →</div>
           </div>
           <div class="tilt-card clickable" data-tilt onclick="openDetail('Трапка Победы (50 Эфира)', 'Активируется по ПКМ на 30 секунд. Обсидиановая клетка: ослепляет всех врагов внутри (Слепота V).')">
-            <div class="feat-icon green">💎</div>
+            <div class="feat-icon green">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 3h12l4 6-10 13L2 9z"/></svg>
+            </div>
             <div class="card-title" style="color:var(--diamond);">Трапка Победы</div>
             <p class="card-text">30 секунд + Слепота V всем врагам внутри.</p>
             <div class="card-hint">Механика →</div>
@@ -716,10 +765,10 @@
       <div class="sec-head">
         <div class="sec-tag">Честная игра</div>
         <h2>Проверка модификаций</h2>
-        <p class="sec-desc">Впиши название мода или кликни по тегу ниже (кстати, тут спрятана пасхалка 😉).</p>
+        <p class="sec-desc">Полный список из правил сервера: начни вводить название или нажми на любой тег (тут же спрятана пасхалка).</p>
       </div>
       <div class="mod-checker">
-        <input type="text" id="mod-search-input" class="mod-search" placeholder="🔍 Поиск мода (Sodium, Litematica, X-Ray, PlasmoVoice...)">
+        <input type="text" id="mod-search-input" class="mod-search" placeholder="Поиск мода (Sodium, Litematica, X-Ray, PlasmoVoice...)">
         <div id="mod-chips" class="mod-chips"></div>
       </div>
     </section>
@@ -734,7 +783,9 @@
       <div class="grid-2">
         <a href="https://t.me/YtopiaCraft" target="_blank" rel="noopener" style="text-decoration:none; color:inherit;">
           <div class="tilt-card stagger-item clickable" data-tilt style="border-color: rgba(56,189,248,0.38);">
-            <div class="feat-icon">✈️</div>
+            <div class="feat-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </div>
             <div class="card-title" style="color:var(--diamond);">Telegram-канал YtopiaCraft</div>
             <p class="card-text">Свежие новости, патчи, промокоды, спойлеры обновлений и розыгрыши ключей прямо в телеге.</p>
             <div class="card-hint">Перейти в t.me/YtopiaCraft →</div>
@@ -742,7 +793,9 @@
         </a>
         <a href="https://discord.gg/xKK7fKfhTT" target="_blank" rel="noopener" style="text-decoration:none; color:inherit;">
           <div class="tilt-card stagger-item clickable" data-tilt style="border-color: rgba(34,197,94,0.35);">
-            <div class="feat-icon green">💬</div>
+            <div class="feat-icon green">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            </div>
             <div class="card-title" style="color:var(--emerald);">Discord-сервер проекта</div>
             <p class="card-text">Общение с игроками и администрацией, клановый поиск, тикеты и канал апелляций на бан/мут.</p>
             <div class="card-hint">Зайти в Discord →</div>
@@ -784,7 +837,7 @@
             <span>Куда подать апелляцию, если наказали ошибочно?</span>
             <span class="faq-arrow">▼</span>
           </button>
-          <div class="faq-a">Все проверки на читы записываются на видео. Подать апелляцию на бан или мут можно в нашем <a href="https://discord.gg/xKK7fKfhTT" target="_blank" rel="noopener" style="color:var(--diamond);">Discord-сервере</a>. Полная документация доступна по команде <code>/rules</code>.</div>
+          <div class="faq-a">Все проверки на читы записываются на видео. Подать апелляцию на бан или мут можно в нашем <a href="https://discord.gg/xKK7fKfhTT" target="_blank" rel="noopener" style="color:var(--diamond);">Discord-сервере</a>. Документация доступна по команде <code>/rules</code>.</div>
         </div>
       </div>
     </section>
@@ -792,7 +845,7 @@
 
   <footer>
     <div class="container footer-flex">
-      <div>© 2026 <strong>YtopiaCraft 3.0</strong> • Сервер Minecraft Java 1.20.1+</div>
+      <div>© 2026 <strong>YtopiaCraft 3.0</strong> • Место, которое есть (Minecraft 1.20.1+)</div>
       <div class="footer-links">
         <a href="https://t.me/YtopiaCraft" target="_blank" rel="noopener">Telegram</a>
         <a href="https://discord.gg/xKK7fKfhTT" target="_blank" rel="noopener">Discord</a>
@@ -813,7 +866,6 @@
   <div id="toast">IP скопирован: ytopiacraft.proximamp.com</div>
 
   <script>
-    // Запрет выделения текста (кроме поля поиска)
     document.addEventListener('selectstart', (e) => {
       if (!e.target || (e.target.tagName !== 'INPUT' && e.target.tagName !== 'TEXTAREA')) {
         e.preventDefault();
@@ -825,7 +877,6 @@
       }
     });
 
-    // 1. Умная шапка + прогресс скролла
     const header = document.getElementById('top-header');
     let lastScrollY = window.scrollY;
     window.addEventListener('scroll', () => {
@@ -842,7 +893,6 @@
       lastScrollY = curY;
     }, { passive: true });
 
-    // 2. Каскадные анимации при скролле
     document.querySelectorAll('.reveal').forEach(sec => {
       sec.querySelectorAll('.stagger-item').forEach((item, idx) => {
         item.style.transitionDelay = (idx * 85) + 'ms';
@@ -855,7 +905,6 @@
     }, { threshold: 0.08 });
     document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 
-    // 3. 3D-наклон и подсветка за мышкой
     if (window.matchMedia('(hover: hover)').matches) {
       document.querySelectorAll('[data-tilt]').forEach(card => {
         card.addEventListener('mousemove', (e) => {
@@ -874,7 +923,6 @@
       });
     }
 
-    // 4. Модальное окно
     function openDetail(title, body) {
       document.getElementById('modal-title').textContent = title;
       document.getElementById('modal-body').textContent = body;
@@ -885,7 +933,6 @@
     }
     document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeDetail(); });
 
-    // 5. Табы и FAQ
     function switchTab(btn, panelId) {
       document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
       document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
@@ -896,7 +943,6 @@
       btn.closest('.faq-item').classList.toggle('open');
     }
 
-    // 6. Копирование IP
     function copyIP(e) {
       const ip = 'ytopiacraft.proximamp.com';
       if (navigator.clipboard) navigator.clipboard.writeText(ip).catch(() => {});
@@ -907,29 +953,41 @@
       if (e && e.clientX) spawnBurst(e.clientX, e.clientY);
     }
 
-    // 7. Чекер модов + пасхалка
     const MODS = [
       { name: 'Sodium / Iris / OptiFine', ok: true, note: 'Разрешено для оптимизации FPS и шейдеров.' },
+      { name: 'ImmediatelyFast / FerriteCore', ok: true, note: 'Разрешённые моды оптимизации памяти и рендера.' },
       { name: 'PlasmoVoice', ok: true, note: 'Официально поддерживается для голосового чата.' },
       { name: 'ReplayMod', ok: true, note: 'Разрешено для записи роликов и откатов.' },
       { name: 'Litematica (без Printer)', ok: true, note: 'Разрешено только для просмотра схем; режим Printer запрещён!' },
       { name: 'MiniMap (без радаров)', ok: true, note: 'Разрешено только без отображения игроков и пещер.' },
       { name: 'AppleSkin / MouseTweaks', ok: true, note: 'Разрешённые QoL-моды интерфейса.' },
       { name: 'ShulkerBoxTooltip / ArmorHUD', ok: true, note: 'Разрешённые информационные моды.' },
-      { name: 'X-Ray / Advanced X-Ray', ok: false, note: 'Строго запрещено (просвет руд и сундуков).' },
-      { name: 'Baritone / Fabaritone', ok: false, note: 'Строго запрещено (бот-автокопание).' },
-      { name: 'AutoTotem / AutoMyst / ChestStealer', ok: false, note: 'Строго запрещено (автоматизация лута и боя).' },
-      { name: 'AutoBuy / AutoSell / AutoFish', ok: false, note: 'Строго запрещено (боты экономики).' },
-      { name: 'Hitbox Mod / NoHurtCam / BetterPvP', ok: false, note: 'Строго запрещено (PvP-преимущество).' },
-      { name: 'Litematica Printer', ok: false, note: 'Строго запрещено (автопостройка).' },
-      { name: 'MiniMap с радаром игроков/пещер', ok: false, note: 'Строго запрещено.' },
-      { name: 'ToroHealth / MobHealthBar / InvMove', ok: false, note: 'Строго запрещено.' },
-      { name: 'Любые чит-клиенты и кликеры', ok: false, note: 'Бан на 30 дней / навсегда.' }
+      { name: 'X-Ray / Advanced X-Ray', ok: false, note: 'Запрещено: просвет руд и сундуков.' },
+      { name: 'FreeCam (кроме YT)', ok: false, note: 'Запрещено обычным игрокам; разрешено только согласованным YT.' },
+      { name: 'Baritone / Fabaritone', ok: false, note: 'Запрещено: бот для автокопания и перемещения.' },
+      { name: 'AutoMyst / XorekAutoMyst', ok: false, note: 'Запрещено: авто-подбор лута из мистиков.' },
+      { name: 'ChestStealer', ok: false, note: 'Запрещено: мгновенное опустошение сундуков.' },
+      { name: 'TopkaAutoBuy / XorekAutoBuy', ok: false, note: 'Запрещено: боты авто-скупки на аукционе.' },
+      { name: 'TopkaAutoSell', ok: false, note: 'Запрещено: скрипты/моды авто-продажи.' },
+      { name: 'AutoTotem', ok: false, note: 'Запрещено: авто-подстановка тотемов в руку.' },
+      { name: 'AutoFish', ok: false, note: 'Запрещено: AFK-рыбалка.' },
+      { name: 'Hitbox Mod', ok: false, note: 'Запрещено: увеличение хитбоксов игроков.' },
+      { name: 'NoHurtCam / HurtAnimationRemover', ok: false, note: 'Запрещено: отключение тряски экрана.' },
+      { name: 'BetterPvP', ok: false, note: 'Запрещено: PvP-мод со встроенным радаром/автоспринтом.' },
+      { name: 'AutoAttack / Combat Clickers', ok: false, note: 'Запрещено: боевые автокликеры.' },
+      { name: 'InvMove', ok: false, note: 'Запрещено: ходьба с открытым инвентарём/чатом.' },
+      { name: 'MiniMap с радаром игроков/пещер', ok: false, note: 'Запрещено: сканер игроков и пещер.' },
+      { name: 'ToroHealth / Neat', ok: false, note: 'Запрещено: отображение HP сквозь стены.' },
+      { name: 'MobHealthBar / HealthBarPlus', ok: false, note: 'Запрещено: чит-индикаторы сквозь блоки.' },
+      { name: 'Schematica / Litematica Printer', ok: false, note: 'Запрещено: автопостройка.' },
+      { name: 'WorldEditCUI / Client WorldEdit', ok: false, note: 'Запрещено: клиентские инжекты.' },
+      { name: 'ItemScroller (Exploit Mode)', ok: false, note: 'Запрещено: использование для дюпа/краша.' },
+      { name: 'Любые чит-клиенты', ok: false, note: 'Бан на 30 дней / навсегда.' }
     ];
     const modInput = document.getElementById('mod-search-input');
     const modBox = document.getElementById('mod-chips');
     function triggerEasterEgg() {
-      openDetail('Ай тигр! Пасхалка найдена 😎', 'База кормит! Выдан секретный невидимый бафф «+1000 к удаче на аирдропах» (на сервере всё по-честному, но настрой уже чемпионский 💎🌿).');
+      openDetail('Ай тигр! Пасхалка найдена', 'База кормит! Выдан секретный невидимый бафф «+1000 к удаче на аирдропах» (на сервере всё по-честному, но настрой уже чемпионский).');
       for (let i = 0; i < 4; i++) {
         setTimeout(() => spawnBurst(Math.random() * window.innerWidth, Math.random() * window.innerHeight * 0.7), i * 140);
       }
@@ -955,13 +1013,12 @@
       }
       modBox.innerHTML = MODS
         .filter(m => !low || m.name.toLowerCase().includes(low))
-        .map(m => `<span class="mod-chip ${m.ok ? 'mod-allow' : 'mod-ban'}" onclick="openDetail('${m.name.replace(/'/g, '')}', '${m.note.replace(/'/g, '')}')">${m.ok ? '✔' : '✖'} ${m.name}</span>`)
+        .map(m => `<span class="mod-chip ${m.ok ? 'mod-allow' : 'mod-ban'}" onclick="openDetail('${m.name.replace(/'/g, '')}', '${m.note.replace(/'/g, '')}')">${m.ok ? '[+]' : '[x]'} ${m.name}</span>`)
         .join('') || '<span style="color:var(--dim); font-size:13px;">Мод не найден в списке — уточни у администрации в Discord.</span>';
     }
     renderMods();
     modInput.addEventListener('input', () => renderMods(modInput.value));
 
-    // 8. Кубические майнкрафт-частицы (изумруды, алмазы, золото)
     const canvas = document.getElementById('particles-bg');
     const ctx = canvas.getContext('2d');
     let W = canvas.width = window.innerWidth;
