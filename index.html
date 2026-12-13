@@ -436,7 +436,7 @@
     <!-- HERO -->
     <section class="hero">
       <div>
-        <div class="status-pill"><span class="pulse-dot"></span> Сервер онлайн • Версия 1.20.1+</div>
+        <div class="status-pill" id="server-status-pill"><span class="pulse-dot"></span> Проверка онлайна • Версия 1.20.1+</div>
         <div class="hero-motto">Утопия — это место, которого нет. А мы —</div>
         <h1>YtopiaCraft: <span class="grad-text">место, которое есть</span></h1>
         <p class="hero-sub">
@@ -1086,6 +1086,41 @@
       requestAnimationFrame(tick);
     }
     tick();
+
+    async function refreshServerStatus() {
+      const pill = document.getElementById('server-status-pill');
+      if (!pill) return;
+      try {
+        let online = false, on = 0, max = 67;
+        try {
+          const r = await fetch('https://api.mcstatus.io/v2/status/java/ytopiacraft.abrdns.com');
+          if (r.ok) {
+            const d = await r.json();
+            online = Boolean(d.online);
+            if (d.players) { on = d.players.online || 0; max = d.players.max || 67; }
+          }
+        } catch (e) {}
+        if (!online) {
+          try {
+            const r2 = await fetch('https://api.mcsrvstat.us/3/ytopiacraft.abrdns.com');
+            if (r2.ok) {
+              const d2 = await r2.json();
+              online = Boolean(d2.online);
+              if (d2.players) { on = d2.players.online || 0; max = d2.players.max || 67; }
+            }
+          } catch (e) {}
+        }
+        if (online) {
+          pill.innerHTML = `<span class="pulse-dot"></span> Сервер онлайн • Игроков: ${on} / ${max} • 1.20.1+`;
+          pill.style.borderColor = '';
+          pill.style.color = '';
+        } else {
+          pill.innerHTML = `<span class="pulse-dot" style="background:#f87171;box-shadow:0 0 8px #f87171;"></span> Сервер оффлайн • 1.20.1+`;
+        }
+      } catch (e) {}
+    }
+    refreshServerStatus();
+    setInterval(refreshServerStatus, 45000);
   </script>
 </body>
 </html>
