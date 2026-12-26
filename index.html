@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
   <title>YtopiaCraft 3.0 — Вики, крафты, артефакты и донат | 1.20.1+</title>
-  <meta name="description" content="YtopiaCraft 3.0 — гриферский сервер Minecraft Java 1.20.1+: кастомные крафты, скрещивание сфер и тотемов за опыт, повышенные чары, Починка II, аирдропы от онлайна и PlasmoVoice.">
+  <meta name="description" content="YtopiaCraft 3.0 — гриферский сервер Minecraft Java 1.20.1+: 6 кастомных крафтов, скрещивание сфер за опыт, повышенные чары, Починка II, аирдропы от онлайна и PlasmoVoice.">
   <meta name="theme-color" content="#0b0f17">
   <style>
     :root {
@@ -637,7 +637,7 @@
         <div class="hero-motto">Утопия — это место, которого нет. А мы —</div>
         <h1>YtopiaCraft: <span class="grad-text">место, которое есть</span></h1>
         <p class="hero-sub">
-          Гриф-сервер <strong>Java 1.20.1+</strong> с полным разбором механик прямо на этой странице: кастомные крафты, скрещивание сфер и тотемов за опыт, повышенные чары с Починкой II, добыча спавнеров 50/50, умные аирдропы и голосовой чат PlasmoVoice.
+          Гриф на <strong>Java 1.20.1+</strong>: 6 кастомных крафтов, скрещивание сфер за опыт, повышенные чары, спавнеры 50/50, аирдропы и PlasmoVoice.
         </p>
         <div class="hero-actions">
           <div class="ip-box" onclick="copyIP(event)" title="Нажми, чтобы скопировать IP">
@@ -649,10 +649,10 @@
           <a href="https://drive.google.com/file/d/1zwMtXceqSD6TDRbwRjC6CG_djZ-VFxtn/view?usp=drivesdk" target="_blank" rel="noopener" class="btn-ghost">Документация</a>
         </div>
         <div class="quick-jumps">
-          <a href="#crafts" class="quick-pill">Кастомные крафты (7)</a>
-          <a href="#forge" class="quick-pill">Скрещивание сфер и тотемов</a>
+          <a href="#crafts" class="quick-pill">Крафты (6)</a>
+          <a href="#forge" class="quick-pill">Крафт сфер</a>
           <a href="#enchants" class="quick-pill">Кастомные чары</a>
-          <a href="#arsenal" class="quick-pill">Донат (на паузе)</a>
+          <a href="#arsenal" class="quick-pill">Донат</a>
           <a href="#commands" class="quick-pill">Команды</a>
         </div>
       </div>
@@ -673,7 +673,7 @@
             </div>
             <div class="stat-mini" onclick="event.stopPropagation(); showDetail('forge-info')">
               <div class="stat-val" style="color:var(--purple);">Anvil</div>
-              <div class="stat-lbl">Ковка сфер и тотемов за XP</div>
+              <div class="stat-lbl">Крафт сфер за XP</div>
             </div>
             <div class="stat-mini" onclick="event.stopPropagation(); showDetail('spawners-info')">
               <div class="stat-val" style="color:var(--amber);">50 / 50</div>
@@ -732,8 +732,8 @@
           <div class="feat-icon purple">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg>
           </div>
-          <div class="card-title">Сферы и Тотемы + Ковка за XP</div>
-          <p class="card-text">Артефакты работают в левой руке. Скрещивай две сферы или два тотема в наковальне за уровни опыта и получай Эпик / Мифик!</p>
+          <div class="card-title">Сферы и Тотемы</div>
+          <p class="card-text">Работают в левой руке. Сферы скрещиваются в наковальне за уровни опыта (Урона + Брони → Гибрид → Абсолютная).</p>
           <div class="card-hint">Шансы и уровни →</div>
         </div>
         <div class="tilt-card stagger-item clickable" data-tilt data-detail="airdrops">
@@ -759,14 +759,6 @@
           <div class="card-title">Умный Пингер (не сломает кирку)</div>
           <p class="card-text">На <strong>200 прочности</strong> кирка предупреждает на экране, а на <strong>100 прочности</strong> жёстко блокирует копание — инструмент не сгорит.</p>
           <div class="card-hint">Как работает →</div>
-        </div>
-        <div class="tilt-card stagger-item clickable" data-tilt data-detail="crafter-info">
-          <div class="feat-icon">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 9h6v6H9z"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3"/></svg>
-          </div>
-          <div class="card-title">Автокрафтер, Ломатель и Печки</div>
-          <p class="card-text">Автоматический крафтер 3×3 по редстоуну, направленный авто-ломатель/фермер с автопочинкой и бесконечные печки без топлива.</p>
-          <div class="card-hint">Подробности →</div>
         </div>
         <div class="tilt-card stagger-item clickable" data-tilt data-detail="economy-info">
           <div class="feat-icon amber">
@@ -807,8 +799,8 @@
     <section id="crafts" class="reveal">
       <div class="sec-head">
         <div class="sec-tag">Верстак и Наковальня</div>
-        <h2>Кастомные крафты и скрещивание артефактов</h2>
-        <p class="sec-desc">Все 7 рецептов верстака прямо с живого сервера (в игре посмотреть можно через <code>/crafts</code>), плюс 4 апгрейда кирок и ковка сфер и тотемов за опыт.</p>
+        <h2>Кастомные крафты и скрещивание сфер</h2>
+        <p class="sec-desc">Все 6 активных рецептов верстака на сервере (в игре: <code>/crafts</code>) и схема улучшения сфер в наковальне.</p>
       </div>
 
       <h3 class="sub-h">Рецепты на верстаке (<code>/crafts</code>)</h3>
@@ -849,24 +841,6 @@
           <div class="craft-recipe-text"><strong>Ведро воды</strong> + <strong>Булыжник</strong> + <strong>Ведро лавы</strong> — удобно, когда нужен обсидиан на базе.</div>
         </div>
 
-        <!-- 3. Плачущий обсидиан -->
-        <div class="craft-card">
-          <div class="craft-head">
-            <div class="craft-title">Плачущий обсидиан</div>
-            <span class="craft-out-badge">×1</span>
-          </div>
-          <div class="craft-row">
-            <div class="craft-grid">
-              <div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div>
-              <div class="slot" title="Обсидиан"><svg viewBox="0 0 16 16"><rect width="16" height="16" fill="#0f0a1a"/><rect x="1" y="1" width="5" height="5" fill="#231638"/><rect x="7" y="2" width="6" height="4" fill="#1b112c"/><rect x="2" y="8" width="4" height="5" fill="#311f52"/><rect x="8" y="8" width="5" height="6" fill="#1e1333"/><rect x="11" y="3" width="3" height="3" fill="#432874"/><rect x="4" y="11" width="3" height="3" fill="#2a1946"/></svg></div><div class="slot" title="Ведро воды"><svg viewBox="0 0 16 16"><rect x="3" y="3" width="10" height="2" fill="#94a3b8"/><rect x="4" y="5" width="8" height="3" fill="#2563eb"/><rect x="5" y="5" width="3" height="2" fill="#60a5fa"/><rect x="3" y="6" width="1" height="7" fill="#64748b"/><rect x="12" y="6" width="1" height="7" fill="#475569"/><rect x="4" y="8" width="8" height="5" fill="#cbd5e1"/><rect x="5" y="9" width="2" height="3" fill="#f1f5f9"/><rect x="10" y="8" width="2" height="5" fill="#94a3b8"/><rect x="4" y="13" width="8" height="2" fill="#64748b"/></svg></div><div class="slot empty"></div>
-              <div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div>
-            </div>
-            <div class="craft-arrow">➜</div>
-            <div class="slot result" title="Плачущий обсидиан"><svg viewBox="0 0 16 16"><rect width="16" height="16" fill="#0f0a1a"/><rect x="1" y="1" width="6" height="5" fill="#231638"/><rect x="8" y="2" width="6" height="5" fill="#1d1230"/><rect x="2" y="8" width="5" height="6" fill="#2a1847"/><rect x="9" y="9" width="5" height="5" fill="#1d1230"/><rect x="2" y="3" width="2" height="5" fill="#a855f7"/><rect x="3" y="8" width="1" height="3" fill="#d946ef"/><rect x="10" y="2" width="2" height="4" fill="#c084fc"/><rect x="11" y="7" width="2" height="4" fill="#9333ea"/><rect x="6" y="10" width="2" height="3" fill="#e879f9"/></svg></div>
-          </div>
-          <div class="craft-recipe-text"><strong>1× Обсидиан</strong> + <strong>1× Ведро воды</strong> — быстрый крафт для якорей возрождения в PvP.</div>
-        </div>
-
         <!-- 4. Трезубец -->
         <div class="craft-card">
           <div class="craft-head">
@@ -893,14 +867,14 @@
           </div>
           <div class="craft-row">
             <div class="craft-grid">
-              <div class="slot" title="Чернит"><svg viewBox="0 0 16 16"><rect width="16" height="16" fill="#1d1a21"/><rect x="1" y="1" width="5" height="5" fill="#2e2934"/><rect x="7" y="1" width="8" height="4" fill="#26222b"/><rect x="2" y="7" width="6" height="4" fill="#38323e"/><rect x="9" y="6" width="5" height="5" fill="#2d2832"/><rect x="1" y="12" width="7" height="3" fill="#26212b"/><rect x="9" y="12" width="6" height="3" fill="#3a3340"/></svg></div><div class="slot" title="Чернит"><svg viewBox="0 0 16 16"><rect width="16" height="16" fill="#1d1a21"/><rect x="1" y="1" width="5" height="5" fill="#2e2934"/><rect x="7" y="1" width="8" height="4" fill="#26222b"/><rect x="2" y="7" width="6" height="4" fill="#38323e"/><rect x="9" y="6" width="5" height="5" fill="#2d2832"/><rect x="1" y="12" width="7" height="3" fill="#26212b"/><rect x="9" y="12" width="6" height="3" fill="#3a3340"/></svg></div><div class="slot" title="Чернит"><svg viewBox="0 0 16 16"><rect width="16" height="16" fill="#1d1a21"/><rect x="1" y="1" width="5" height="5" fill="#2e2934"/><rect x="7" y="1" width="8" height="4" fill="#26222b"/><rect x="2" y="7" width="6" height="4" fill="#38323e"/><rect x="9" y="6" width="5" height="5" fill="#2d2832"/><rect x="1" y="12" width="7" height="3" fill="#26212b"/><rect x="9" y="12" width="6" height="3" fill="#3a3340"/></svg></div>
-              <div class="slot" title="Чернит"><svg viewBox="0 0 16 16"><rect width="16" height="16" fill="#1d1a21"/><rect x="1" y="1" width="5" height="5" fill="#2e2934"/><rect x="7" y="1" width="8" height="4" fill="#26222b"/><rect x="2" y="7" width="6" height="4" fill="#38323e"/><rect x="9" y="6" width="5" height="5" fill="#2d2832"/><rect x="1" y="12" width="7" height="3" fill="#26212b"/><rect x="9" y="12" width="6" height="3" fill="#3a3340"/></svg></div><div class="slot" title="Незеритовый блок"><svg viewBox="0 0 16 16"><rect width="16" height="16" fill="#2b2629"/><rect x="1" y="1" width="14" height="14" fill="#423b3f"/><rect x="3" y="3" width="10" height="10" fill="#352f33"/><rect x="4" y="4" width="8" height="2" fill="#595055"/><rect x="4" y="4" width="2" height="6" fill="#595055"/><rect x="6" y="6" width="4" height="4" fill="#282326"/><rect x="10" y="10" width="3" height="3" fill="#1f1b1d"/></svg></div><div class="slot" title="Чернит"><svg viewBox="0 0 16 16"><rect width="16" height="16" fill="#1d1a21"/><rect x="1" y="1" width="5" height="5" fill="#2e2934"/><rect x="7" y="1" width="8" height="4" fill="#26222b"/><rect x="2" y="7" width="6" height="4" fill="#38323e"/><rect x="9" y="6" width="5" height="5" fill="#2d2832"/><rect x="1" y="12" width="7" height="3" fill="#26212b"/><rect x="9" y="12" width="6" height="3" fill="#3a3340"/></svg></div>
-              <div class="slot" title="Чернит"><svg viewBox="0 0 16 16"><rect width="16" height="16" fill="#1d1a21"/><rect x="1" y="1" width="5" height="5" fill="#2e2934"/><rect x="7" y="1" width="8" height="4" fill="#26222b"/><rect x="2" y="7" width="6" height="4" fill="#38323e"/><rect x="9" y="6" width="5" height="5" fill="#2d2832"/><rect x="1" y="12" width="7" height="3" fill="#26212b"/><rect x="9" y="12" width="6" height="3" fill="#3a3340"/></svg></div><div class="slot" title="Чернит"><svg viewBox="0 0 16 16"><rect width="16" height="16" fill="#1d1a21"/><rect x="1" y="1" width="5" height="5" fill="#2e2934"/><rect x="7" y="1" width="8" height="4" fill="#26222b"/><rect x="2" y="7" width="6" height="4" fill="#38323e"/><rect x="9" y="6" width="5" height="5" fill="#2d2832"/><rect x="1" y="12" width="7" height="3" fill="#26212b"/><rect x="9" y="12" width="6" height="3" fill="#3a3340"/></svg></div><div class="slot" title="Чернит"><svg viewBox="0 0 16 16"><rect width="16" height="16" fill="#1d1a21"/><rect x="1" y="1" width="5" height="5" fill="#2e2934"/><rect x="7" y="1" width="8" height="4" fill="#26222b"/><rect x="2" y="7" width="6" height="4" fill="#38323e"/><rect x="9" y="6" width="5" height="5" fill="#2d2832"/><rect x="1" y="12" width="7" height="3" fill="#26212b"/><rect x="9" y="12" width="6" height="3" fill="#3a3340"/></svg></div>
+              <div class="slot" title="Плачущий обсидиан"><svg viewBox="0 0 16 16"><rect width="16" height="16" fill="#0f0a1a"/><rect x="1" y="1" width="6" height="5" fill="#231638"/><rect x="8" y="2" width="6" height="5" fill="#1d1230"/><rect x="2" y="8" width="5" height="6" fill="#2a1847"/><rect x="9" y="9" width="5" height="5" fill="#1d1230"/><rect x="2" y="3" width="2" height="5" fill="#a855f7"/><rect x="3" y="8" width="1" height="3" fill="#d946ef"/><rect x="10" y="2" width="2" height="4" fill="#c084fc"/><rect x="11" y="7" width="2" height="4" fill="#9333ea"/><rect x="6" y="10" width="2" height="3" fill="#e879f9"/></svg></div><div class="slot" title="Плачущий обсидиан"><svg viewBox="0 0 16 16"><rect width="16" height="16" fill="#0f0a1a"/><rect x="1" y="1" width="6" height="5" fill="#231638"/><rect x="8" y="2" width="6" height="5" fill="#1d1230"/><rect x="2" y="8" width="5" height="6" fill="#2a1847"/><rect x="9" y="9" width="5" height="5" fill="#1d1230"/><rect x="2" y="3" width="2" height="5" fill="#a855f7"/><rect x="3" y="8" width="1" height="3" fill="#d946ef"/><rect x="10" y="2" width="2" height="4" fill="#c084fc"/><rect x="11" y="7" width="2" height="4" fill="#9333ea"/><rect x="6" y="10" width="2" height="3" fill="#e879f9"/></svg></div><div class="slot" title="Плачущий обсидиан"><svg viewBox="0 0 16 16"><rect width="16" height="16" fill="#0f0a1a"/><rect x="1" y="1" width="6" height="5" fill="#231638"/><rect x="8" y="2" width="6" height="5" fill="#1d1230"/><rect x="2" y="8" width="5" height="6" fill="#2a1847"/><rect x="9" y="9" width="5" height="5" fill="#1d1230"/><rect x="2" y="3" width="2" height="5" fill="#a855f7"/><rect x="3" y="8" width="1" height="3" fill="#d946ef"/><rect x="10" y="2" width="2" height="4" fill="#c084fc"/><rect x="11" y="7" width="2" height="4" fill="#9333ea"/><rect x="6" y="10" width="2" height="3" fill="#e879f9"/></svg></div>
+              <div class="slot" title="Плачущий обсидиан"><svg viewBox="0 0 16 16"><rect width="16" height="16" fill="#0f0a1a"/><rect x="1" y="1" width="6" height="5" fill="#231638"/><rect x="8" y="2" width="6" height="5" fill="#1d1230"/><rect x="2" y="8" width="5" height="6" fill="#2a1847"/><rect x="9" y="9" width="5" height="5" fill="#1d1230"/><rect x="2" y="3" width="2" height="5" fill="#a855f7"/><rect x="3" y="8" width="1" height="3" fill="#d946ef"/><rect x="10" y="2" width="2" height="4" fill="#c084fc"/><rect x="11" y="7" width="2" height="4" fill="#9333ea"/><rect x="6" y="10" width="2" height="3" fill="#e879f9"/></svg></div><div class="slot" title="Незеритовый блок"><svg viewBox="0 0 16 16"><rect width="16" height="16" fill="#2b2629"/><rect x="1" y="1" width="14" height="14" fill="#423b3f"/><rect x="3" y="3" width="10" height="10" fill="#352f33"/><rect x="4" y="4" width="8" height="2" fill="#595055"/><rect x="4" y="4" width="2" height="6" fill="#595055"/><rect x="6" y="6" width="4" height="4" fill="#282326"/><rect x="10" y="10" width="3" height="3" fill="#1f1b1d"/></svg></div><div class="slot" title="Плачущий обсидиан"><svg viewBox="0 0 16 16"><rect width="16" height="16" fill="#0f0a1a"/><rect x="1" y="1" width="6" height="5" fill="#231638"/><rect x="8" y="2" width="6" height="5" fill="#1d1230"/><rect x="2" y="8" width="5" height="6" fill="#2a1847"/><rect x="9" y="9" width="5" height="5" fill="#1d1230"/><rect x="2" y="3" width="2" height="5" fill="#a855f7"/><rect x="3" y="8" width="1" height="3" fill="#d946ef"/><rect x="10" y="2" width="2" height="4" fill="#c084fc"/><rect x="11" y="7" width="2" height="4" fill="#9333ea"/><rect x="6" y="10" width="2" height="3" fill="#e879f9"/></svg></div>
+              <div class="slot" title="Плачущий обсидиан"><svg viewBox="0 0 16 16"><rect width="16" height="16" fill="#0f0a1a"/><rect x="1" y="1" width="6" height="5" fill="#231638"/><rect x="8" y="2" width="6" height="5" fill="#1d1230"/><rect x="2" y="8" width="5" height="6" fill="#2a1847"/><rect x="9" y="9" width="5" height="5" fill="#1d1230"/><rect x="2" y="3" width="2" height="5" fill="#a855f7"/><rect x="3" y="8" width="1" height="3" fill="#d946ef"/><rect x="10" y="2" width="2" height="4" fill="#c084fc"/><rect x="11" y="7" width="2" height="4" fill="#9333ea"/><rect x="6" y="10" width="2" height="3" fill="#e879f9"/></svg></div><div class="slot" title="Плачущий обсидиан"><svg viewBox="0 0 16 16"><rect width="16" height="16" fill="#0f0a1a"/><rect x="1" y="1" width="6" height="5" fill="#231638"/><rect x="8" y="2" width="6" height="5" fill="#1d1230"/><rect x="2" y="8" width="5" height="6" fill="#2a1847"/><rect x="9" y="9" width="5" height="5" fill="#1d1230"/><rect x="2" y="3" width="2" height="5" fill="#a855f7"/><rect x="3" y="8" width="1" height="3" fill="#d946ef"/><rect x="10" y="2" width="2" height="4" fill="#c084fc"/><rect x="11" y="7" width="2" height="4" fill="#9333ea"/><rect x="6" y="10" width="2" height="3" fill="#e879f9"/></svg></div><div class="slot" title="Плачущий обсидиан"><svg viewBox="0 0 16 16"><rect width="16" height="16" fill="#0f0a1a"/><rect x="1" y="1" width="6" height="5" fill="#231638"/><rect x="8" y="2" width="6" height="5" fill="#1d1230"/><rect x="2" y="8" width="5" height="6" fill="#2a1847"/><rect x="9" y="9" width="5" height="5" fill="#1d1230"/><rect x="2" y="3" width="2" height="5" fill="#a855f7"/><rect x="3" y="8" width="1" height="3" fill="#d946ef"/><rect x="10" y="2" width="2" height="4" fill="#c084fc"/><rect x="11" y="7" width="2" height="4" fill="#9333ea"/><rect x="6" y="10" width="2" height="3" fill="#e879f9"/></svg></div>
             </div>
             <div class="craft-arrow">➜</div>
             <div class="slot result" title="Череп визер-скелета"><svg viewBox="0 0 16 16"><rect x="3" y="2" width="10" height="11" fill="#2c2a2e"/><rect x="4" y="3" width="8" height="3" fill="#3f3b42"/><rect x="4" y="7" width="3" height="2" fill="#0d0c0e"/><rect x="9" y="7" width="3" height="2" fill="#0d0c0e"/><rect x="7" y="9" width="2" height="2" fill="#0d0c0e"/><rect x="4" y="11" width="8" height="2" fill="#1e1c20"/><rect x="5" y="11" width="1" height="2" fill="#4f4a52"/><rect x="7" y="11" width="2" height="2" fill="#4f4a52"/><rect x="10" y="11" width="1" height="2" fill="#4f4a52"/></svg></div>
           </div>
-          <div class="craft-recipe-text"><strong>8× Чернит</strong> + <strong>1× Незеритовый блок</strong> — гарантированный крафт черепа для маяка.</div>
+          <div class="craft-recipe-text"><strong>8× Плачущий обсидиан</strong> + <strong>1× Незеритовый блок</strong> — крафт черепа для маяка.</div>
         </div>
 
         <!-- 6. Щиток черепахи -->
@@ -939,68 +913,28 @@
           <div class="craft-recipe-text"><strong>8× Изумруд</strong> + <strong>1× Пустая бутылочка</strong> — быстро копи опыт на скрещивание сфер и Починку II.</div>
         </div>
 
-        <!-- 8. Апгрейд кирок в наковальне -->
-        <div class="craft-card span-2" id="pick-upgrade-card">
-          <div class="craft-head">
-            <div class="craft-title">Апгрейд кирок в наковальне</div>
-            <span class="craft-out-badge" style="color:var(--diamond); border-color:rgba(56,189,248,0.4); background:var(--diamond-soft);">3 уровня XP</span>
-          </div>
-          <p class="card-text" style="margin-bottom:10px;">Не трать заново чары — прокачай материал кирки в наковальне за <strong>3 уровня опыта</strong>:</p>
-          <div class="ench-chips">
-            <span class="ench-chip">Деревянная + Булыжник <span>➜ Каменная</span></span>
-            <span class="ench-chip">Каменная + Железный слиток <span>➜ Железная</span></span>
-            <span class="ench-chip">Золотая + Железный слиток <span>➜ Железная</span></span>
-            <span class="ench-chip hot">Железная + Алмаз <span>➜ Алмазная</span></span>
-          </div>
-          <div class="craft-recipe-text">Также не забудь: <strong>Починка II</strong> собирается скрещиванием двух книг Починки I в наковальне — она чинит <strong>в 2 раза больше прочности за опыт</strong>!</div>
-        </div>
+
       </div>
 
-      <!-- Скрещивание сфер и тотемов -->
-      <h3 class="sub-h" id="forge">Скрещивание сфер и тотемов за опыт</h3>
-      <div class="merge-chain">
-        <div class="merge-box">
-          <div class="tier-badge" style="background:var(--purple-soft); color:var(--purple); border:1px solid rgba(192,132,252,0.4);">СФЕРЫ</div>
-          <div class="card-title">Как улучшать сферы за опыт</div>
-          <p class="card-text">Кладутся в <strong>левую руку</strong> — баффы держатся постоянно и снимаются сразу, как только убираешь сферу. В печке (5 сек) любую сферу можно переплавить в <strong>Осколки сферы</strong> (1 / 3 / 10 шт.) для обмена!</p>
-          <div class="merge-step">
-            <span class="merge-item">Сфера Урона</span>
-            <span>+</span>
-            <span class="merge-item">Сфера Брони</span>
-            <span style="color:var(--amber);">➜</span>
-            <span class="merge-item epic">Эпический Гибрид</span>
-            <div class="merge-meta">Цена в наковальне: 30 уровней опыта • Шанс успеха: 80%</div>
-          </div>
-          <div class="merge-step">
-            <span class="merge-item epic">Эпический Гибрид</span>
-            <span>+</span>
-            <span class="merge-item epic">Эпический Гибрид</span>
-            <span style="color:var(--amber);">➜</span>
-            <span class="merge-item myth">Абсолютная Сфера Разрушения</span>
-            <div class="merge-meta">Цена в наковальне: 60 уровней опыта • Шанс успеха: 50%</div>
-          </div>
+      <!-- Скрещивание сфер -->
+      <h3 class="sub-h" id="forge">Скрещивание сфер в наковальне</h3>
+      <div class="merge-box">
+        <p class="card-text">Сфера работает, пока лежит в <strong>левой руке</strong>. В обычной печке (5 сек) её можно переплавить в Осколки сферы: обычная даёт <strong>1</strong>, эпическая — <strong>3</strong>, абсолютная — <strong>10</strong>.</p>
+        <div class="merge-step">
+          <span class="merge-item">Обычная Сфера Урона</span>
+          <span>+</span>
+          <span class="merge-item">Обычная Сфера Брони</span>
+          <span style="color:var(--amber);">➜</span>
+          <span class="merge-item epic">Эпический Гибрид</span>
+          <div class="merge-meta">Цена: 30 уровней опыта • Шанс успеха: 80%</div>
         </div>
-
-        <div class="merge-box" style="border-color:rgba(251,191,36,0.34); border-bottom-color:var(--amber);">
-          <div class="tier-badge" style="background:var(--amber-soft); color:var(--amber); border:1px solid rgba(251,191,36,0.4);">ТОТЕМЫ И АМУЛЕТЫ</div>
-          <div class="card-title">Кузнечная ветка тотемов (16×16 текстуры)</div>
-          <p class="card-text">У каждого амулета своя пиксельная текстура из серверного ресурспака. Все эффекты работают только пока амулет в левой руке.</p>
-          <div class="merge-step">
-            <span class="merge-item">Амулет Титановой Цитадели</span>
-            <span>+</span>
-            <span class="merge-item">Амулет Быстрого Ветра</span>
-            <span style="color:var(--amber);">➜</span>
-            <span class="merge-item epic">Тотем Стража Края</span>
-            <div class="merge-meta">Ветка: Обычные ➜ Эпический тотем (+6 HP, Скорость II, Сопр. II, Спешка I)</div>
-          </div>
-          <div class="merge-step">
-            <span class="merge-item epic">Тотем Стража Края</span>
-            <span>+</span>
-            <span class="merge-item epic">Тотем Стража Края</span>
-            <span style="color:var(--amber);">➜</span>
-            <span class="merge-item myth">Мифический Тотем Владыки</span>
-            <div class="merge-meta">Ветка: 2× Эпик ➜ Мифик (+10 HP / +5 сердец, Сопр. III, Огнестойкость)</div>
-          </div>
+        <div class="merge-step">
+          <span class="merge-item epic">Эпический Гибрид</span>
+          <span>+</span>
+          <span class="merge-item epic">Эпический Гибрид</span>
+          <span style="color:var(--amber);">➜</span>
+          <span class="merge-item myth">Абсолютная Сфера Разрушения</span>
+          <div class="merge-meta">Цена: 60 уровней опыта • Шанс успеха: 50%</div>
         </div>
       </div>
     </section>
@@ -1033,9 +967,8 @@
           <div class="feat-icon green"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M14 10L4 20"/><path d="M14 4c4 0 6 2 6 6"/><path d="M9 5l10 10"/></svg></div>
           <div class="card-title">Добыча и инструменты</div>
           <ul class="perk-list">
-            <li><strong>Бульдозер (I–III)</strong> — копает область 3×3, 5×5 и больше</li>
-            <li><strong>Мега-Бульдозер (I)</strong> — гигантский куб <strong>9×9×9</strong> за удар</li>
-            <li><strong>Дровосек (I–II)</strong> — рубит область древесины топором</li>
+            <li><strong>Бульдозер (I–III)</strong> — копает область <strong>3×3</strong>; уровень повышает глубину (1 / 2 / 3 блока)</li>
+                        <li><strong>Дровосек (I–II)</strong> — рубит область древесины топором</li>
             <li><strong>Авто-плавка (I)</strong> — руда ➜ слиток, песок ➜ стекло сразу</li>
             <li><strong>Магнит (I)</strong> — добытые блоки и лут летят сразу в инвентарь</li>
             <li><strong>Опытный (I–V)</strong> — больше опыта с руд и мобов</li>
@@ -1256,42 +1189,38 @@
         <div class="grid-4">
           <div class="tilt-card">
             <span class="ether-price">90 Эфира в /shop</span>
-            <div class="card-title" style="color:#f87171;">Обычная Сфера Урона</div>
-            <p class="card-text" style="font-size:12.5px; margin-bottom:6px;">Магма-блок • Переплавка: 1 осколок</p>
+            <div class="card-title" style="color:#f87171;">Сфера Урона</div>
+            <p class="card-text" style="font-size:12px; margin-bottom:6px;">Обычная • Магма-блок • 1 осколок</p>
             <ul class="perk-list">
-              <li>+1.0 Урон, +4.0 HP (+2 сер.)</li>
-              <li>Эффект: <strong>Сила I</strong></li>
-              <li>Скрести с Сферой Брони → Гибрид</li>
+              <li>Атрибуты: +1 урон, +4 HP (+2 сер.)</li>
+              <li>Эффекты: Сила I</li>
             </ul>
           </div>
           <div class="tilt-card">
             <span class="ether-price">90 Эфира в /shop</span>
-            <div class="card-title" style="color:var(--amber);">Обычная Сфера Брони</div>
-            <p class="card-text" style="font-size:12.5px; margin-bottom:6px;">Лазурит-блок • Переплавка: 1 осколок</p>
+            <div class="card-title" style="color:var(--amber);">Сфера Брони</div>
+            <p class="card-text" style="font-size:12px; margin-bottom:6px;">Обычная • Лазурит-блок • 1 осколок</p>
             <ul class="perk-list">
-              <li>+4.5 Броня, +4.0 HP, +100% отбр.</li>
-              <li>Минус: -2.0 атака, Замедление I</li>
-              <li>Эффект: <strong>Сопротивление III</strong></li>
+              <li>Атрибуты: +4.5 брони, +4 HP, +100% стойкость, -2 урон</li>
+              <li>Эффекты: Сопротивление III, Замедление I</li>
             </ul>
           </div>
           <div class="tilt-card" style="border-color:rgba(192,132,252,0.42);">
-            <span class="ether-price">180 Эфира / крафт 30 XP</span>
+            <span class="ether-price">180 Эфира / 30 ур. (80%)</span>
             <div class="card-title" style="color:var(--purple);">Эпический Гибрид</div>
-            <p class="card-text" style="font-size:12.5px; margin-bottom:6px;">Плач. обсидиан • Переплавка: 3 осколка</p>
+            <p class="card-text" style="font-size:12px; margin-bottom:6px;">Эпическая • Плач. обсидиан • 3 осколка</p>
             <ul class="perk-list">
-              <li>+5.0 Броня, +100% отбр., Сила I (+3 от эффекта)</li>
-              <li>Эффекты: <strong>Сила I, Сопротивление III</strong></li>
-              <li>Минус: <span style="color:var(--red);">Замедление II</span></li>
+              <li>Атрибуты: +5 брони, +100% стойкость</li>
+              <li>Эффекты: Сила I, Сопротивление III, <span style="color:var(--red);">Замедление II</span></li>
             </ul>
           </div>
           <div class="tilt-card" style="border-color:rgba(244,63,94,0.48);">
-            <span class="ether-price">360 Эфира / крафт 60 XP</span>
+            <span class="ether-price">360 Эфира / 60 ур. (50%)</span>
             <div class="card-title" style="color:#fb7185;">Абсолютная Сфера</div>
-            <p class="card-text" style="font-size:12.5px; margin-bottom:6px;">Кактус • Переплавка: 10 осколков</p>
+            <p class="card-text" style="font-size:12px; margin-bottom:6px;">Легендарная • Кактус • 10 осколков</p>
             <ul class="perk-list">
-              <li>+1.0 Урон, +8.0 Броня, +8.0 HP (+4 сер.), +100% отбр.</li>
-              <li>Эффекты: <strong>Сила II, Скорость II</strong></li>
-              <li><strong>Регенерация I, Сопротивление I</strong></li>
+              <li>Атрибуты: +1 урон, +8 брони, +8 HP (+4 сер.), +100% стойкость</li>
+              <li>Эффекты: Сила II, Скорость II, Регенерация I, Сопротивление I</li>
             </ul>
           </div>
 
@@ -1312,11 +1241,11 @@
             <ul class="perk-list">
               <li><strong>Скорость II</strong></li>
               <li><strong>Ночное зрение I</strong></li>
-              <li>База для Эпического тотема</li>
+              <li>В левой руке</li>
             </ul>
           </div>
           <div class="tilt-card" style="border-color:rgba(192,132,252,0.42);">
-            <span class="ether-price">340 Эфира / крафт</span>
+            <span class="ether-price">340 Эфира в /shop</span>
             <div class="card-title" style="color:var(--purple);">Тотем Стража Края</div>
             <p class="card-text" style="font-size:12.5px; margin-bottom:6px;">Эпический тотем (16×16)</p>
             <ul class="perk-list">
@@ -1326,7 +1255,7 @@
             </ul>
           </div>
           <div class="tilt-card" style="border-color:rgba(244,63,94,0.48);">
-            <span class="ether-price">680 Эфира / крафт</span>
+            <span class="ether-price">680 Эфира в /shop</span>
             <div class="card-title" style="color:#fb7185;">Мифический Владыки</div>
             <p class="card-text" style="font-size:12.5px; margin-bottom:6px;">Высший артефакт (16×16)</p>
             <ul class="perk-list">
@@ -1558,10 +1487,10 @@
         </div>
         <div class="faq-item stagger-item">
           <button class="faq-q" onclick="toggleFaq(this)">
-            <span>Как скрещивать сферы и тотемы за опыт?</span>
+            <span>Как скрещивать сферы за опыт?</span>
             <span class="faq-arrow">▼</span>
           </button>
-          <div class="faq-a">Берёшь две нужные сферы в обычную наковальню: <strong>Урона + Брони = 30 ур. опыта (80% шанс) → Эпический Гибрид</strong>; <strong>2× Гибрида = 60 ур. (50% шанс) → Абсолютная Сфера Разрушения</strong>. Тотемы улучшаются по цепочке Титановая Цитадель + Быстрый Ветер → Эпик → Мифический Владыки. Ненужную сферу можно переплавить в печке (5 сек) в Осколки сферы.</div>
+          <div class="faq-a">Берёшь две нужные сферы в обычную наковальню: <strong>Урона + Брони = 30 ур. опыта (80% шанс) → Эпический Гибрид</strong>; <strong>2× Гибрида = 60 ур. (50% шанс) → Абсолютная Сфера Разрушения</strong>. Все эффекты действуют, пока сфера лежит в левой руке. Ненужную сферу можно переплавить в печке (5 сек) в Осколки сферы.</div>
         </div>
         <div class="faq-item stagger-item">
           <button class="faq-q" onclick="toggleFaq(this)">
@@ -1624,7 +1553,7 @@
         html: `<p>Честный гриф-сервер на <strong>Minecraft Java 1.20.1+</strong>. Главный принцип — никакой обязаловки с донатом: весь топовый шмот, артефакты, ключи и даже привилегии можно выбить прямо в игре.</p>
         <ul>
           <li><strong>Спавн:</strong> Скупщик (<code>/seller</code>), Аукцион (<code>/ah</code>), Донат-Магазин за Эфир (<code>/shop</code>), 5 видов кейсов с 3D-анимацией и путеводитель <code>/help</code>.</li>
-          <li><strong>Механики:</strong> 7 кастомных крафтов (<code>/crafts</code>), скрещивание сфер и тотемов за XP, Починка II, спавнеры 50/50, Пингер (стоп на 100 прочности).</li>
+          <li><strong>Механики:</strong> 6 кастомных крафтов (<code>/crafts</code>), скрещивание сфер за XP, Починка II, спавнеры 50/50, Пингер (стоп на 100 прочности).</li>
           <li><strong>Контент:</strong> открытый Энд с элитрами, аирдропы от онлайна, кланы и PlasmoVoice.</li>
         </ul>`
       },
@@ -1647,14 +1576,13 @@
         </ul>`
       },
       'forge-info': {
-        title: 'Кузня сфер и тотемов за опыт',
-        html: `<p>Все сферы и тотемы активируются, когда держишь их в <strong>левой руке</strong> (и сразу снимают баффы, как только убираешь):</p>
+        title: 'Скрещивание сфер за опыт',
+        html: `<p>Сферы работают, пока держишь их в <strong>левой руке</strong>:</p>
         <ul>
           <li><strong>Обычная Сфера Урона + Сфера Брони</strong> → <code>30 уровней XP</code> (шанс <strong>80%</strong>) → <strong>Эпический Гибрид</strong>.</li>
           <li><strong>2× Эпических Гибрида</strong> → <code>60 уровней XP</code> (шанс <strong>50%</strong>) → <strong>Абсолютная Сфера Разрушения</strong>.</li>
           <li><strong>Переплавка в печке (5 сек):</strong> даёт 1 / 3 / 10 Осколков сферы для обмена.</li>
-          <li><strong>Тотемы:</strong> Титановая Цитадель + Быстрый Ветер → Эпический Тотем Стража Края → 2× Эпика → Мифический Тотем Владыки (+10 HP).</li>
-        </ul>`
+                  </ul>`
       },
       'spawners-info': {
         title: 'Спавнеры: добыча 50/50 и лимит чанка',
@@ -1672,14 +1600,6 @@
           <li>На <strong>100 прочности</strong> срабатывает жёсткий стоп: удары и копание блокируются со звуком наковальни, и прочность больше не тратится.</li>
         </ul>
         <div class="m-tip">Чара <code>Пингер</code> также стоит на Буре Утопии из <code>/shop</code>.</div>`
-      },
-      'crafter-info': {
-        title: 'Автокрафтер, авто-ломатель и бесконечные печки',
-        html: `<ul>
-          <li><strong>Автокрафтер (раздатчик):</strong> сетка 3×3 + буфер сырья внутри блока. Закрепи шаблон кнопкой и подай редстоун-сигнал.</li>
-          <li><strong>Авто-ломатель / фермер (выбрасыватель):</strong> ломает блок перед собой, а с мотыгой пашет землю и пересаживает урожай. Поддерживает <strong>Починку</strong>.</li>
-          <li><strong>Бесконечные печки:</strong> плавят без топлива и имеют автоперенос ресурсов.</li>
-        </ul>`
       },
       'economy-info': {
         title: 'Экономика: Монеты и Эфир',
