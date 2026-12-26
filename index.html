@@ -435,16 +435,18 @@
       width: 38px; height: 38px; border-radius: 5px;
       background: #1b2435; border: 1px solid rgba(255,255,255,0.08);
       display: flex; align-items: center; justify-content: center;
-      font-size: 18px; position: relative;
+      position: relative;
       box-shadow: inset 0 2px 4px rgba(0,0,0,0.45);
     }
+    .slot svg { width: 28px; height: 28px; display: block; shape-rendering: crispEdges; }
     .slot.empty { background: #121926; opacity: 0.45; }
     .slot.result {
-      width: 48px; height: 48px; font-size: 22px;
+      width: 48px; height: 48px;
       background: linear-gradient(135deg, rgba(34,197,94,0.18), rgba(56,189,248,0.18));
       border: 1.5px solid var(--emerald);
       flex-shrink: 0;
     }
+    .slot.result svg { width: 34px; height: 34px; }
     .slot-qty {
       position: absolute; right: 2px; bottom: 0; font-size: 10px; font-weight: 900;
       color: #fff; text-shadow: 0 1px 2px #000;
@@ -647,11 +649,11 @@
           <a href="https://drive.google.com/file/d/1zwMtXceqSD6TDRbwRjC6CG_djZ-VFxtn/view?usp=drivesdk" target="_blank" rel="noopener" class="btn-ghost">Документация</a>
         </div>
         <div class="quick-jumps">
-          <a href="#crafts" class="quick-pill">⚒ Кастомные крафты (7)</a>
-          <a href="#forge" class="quick-pill">🔮 Скрещивание сфер и тотемов</a>
-          <a href="#enchants" class="quick-pill">✨ Кастомные чары</a>
-          <a href="#arsenal" class="quick-pill">👑 Донат (временно на паузе)</a>
-          <a href="#commands" class="quick-pill">⌨ Команды</a>
+          <a href="#crafts" class="quick-pill">Кастомные крафты (7)</a>
+          <a href="#forge" class="quick-pill">Скрещивание сфер и тотемов</a>
+          <a href="#enchants" class="quick-pill">Кастомные чары</a>
+          <a href="#arsenal" class="quick-pill">Донат (на паузе)</a>
+          <a href="#commands" class="quick-pill">Команды</a>
         </div>
       </div>
 
@@ -770,7 +772,7 @@
           <div class="feat-icon amber">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M9.5 9.5h4a1.5 1.5 0 0 1 0 3h-3a1.5 1.5 0 0 0 0 3h4"/></svg>
           </div>
-          <div class="card-title">Монеты (Ⓜ) и Эфир (🔥)</div>
+          <div class="card-title">Монеты и Эфир</div>
           <p class="card-text">Фарми монеты у Скупщика (<code>/seller</code>) и на Аукционе (<code>/ah</code>). Эфир из кейсов и обменов тратится в <code>/shop</code> на артефакты и трапки.</p>
           <div class="card-hint">Как работает экономика →</div>
         </div>
@@ -809,7 +811,7 @@
         <p class="sec-desc">Все 7 рецептов верстака прямо с живого сервера (в игре посмотреть можно через <code>/crafts</code>), плюс 4 апгрейда кирок и ковка сфер и тотемов за опыт.</p>
       </div>
 
-      <h3 class="sub-h">🛠 Рецепты на верстаке (<code>/crafts</code>)</h3>
+      <h3 class="sub-h">Рецепты на верстаке (<code>/crafts</code>)</h3>
       <div class="grid-3">
         <!-- 1. Зачарованное золотое яблоко -->
         <div class="craft-card">
@@ -819,14 +821,14 @@
           </div>
           <div class="craft-row">
             <div class="craft-grid">
-              <div class="slot" title="Золотой блок">🟨</div><div class="slot" title="Золотой блок">🟨</div><div class="slot" title="Золотой блок">🟨</div>
-              <div class="slot" title="Золотой блок">🟨</div><div class="slot" title="Яблоко">🍎</div><div class="slot" title="Золотой блок">🟨</div>
-              <div class="slot" title="Золотой блок">🟨</div><div class="slot" title="Золотой блок">🟨</div><div class="slot" title="Золотой блок">🟨</div>
+              <div class="slot" title="Золотой блок"><svg viewBox="0 0 16 16"><rect width="16" height="16" fill="#d9a120"/><rect x="1" y="1" width="14" height="14" fill="#f7c93e"/><rect x="2" y="2" width="12" height="12" fill="#ffd95a"/><rect x="2" y="2" width="5" height="2" fill="#fff3a8"/><rect x="2" y="4" width="2" height="3" fill="#fff3a8"/><rect x="10" y="12" width="4" height="2" fill="#c98812"/><rect x="12" y="9" width="2" height="5" fill="#c98812"/><rect x="1" y="14" width="14" height="1" fill="#a86d0a"/><rect x="14" y="1" width="1" height="14" fill="#a86d0a"/></svg></div><div class="slot" title="Золотой блок"><svg viewBox="0 0 16 16"><rect width="16" height="16" fill="#d9a120"/><rect x="1" y="1" width="14" height="14" fill="#f7c93e"/><rect x="2" y="2" width="12" height="12" fill="#ffd95a"/><rect x="2" y="2" width="5" height="2" fill="#fff3a8"/><rect x="2" y="4" width="2" height="3" fill="#fff3a8"/><rect x="10" y="12" width="4" height="2" fill="#c98812"/><rect x="12" y="9" width="2" height="5" fill="#c98812"/><rect x="1" y="14" width="14" height="1" fill="#a86d0a"/><rect x="14" y="1" width="1" height="14" fill="#a86d0a"/></svg></div><div class="slot" title="Золотой блок"><svg viewBox="0 0 16 16"><rect width="16" height="16" fill="#d9a120"/><rect x="1" y="1" width="14" height="14" fill="#f7c93e"/><rect x="2" y="2" width="12" height="12" fill="#ffd95a"/><rect x="2" y="2" width="5" height="2" fill="#fff3a8"/><rect x="2" y="4" width="2" height="3" fill="#fff3a8"/><rect x="10" y="12" width="4" height="2" fill="#c98812"/><rect x="12" y="9" width="2" height="5" fill="#c98812"/><rect x="1" y="14" width="14" height="1" fill="#a86d0a"/><rect x="14" y="1" width="1" height="14" fill="#a86d0a"/></svg></div>
+              <div class="slot" title="Золотой блок"><svg viewBox="0 0 16 16"><rect width="16" height="16" fill="#d9a120"/><rect x="1" y="1" width="14" height="14" fill="#f7c93e"/><rect x="2" y="2" width="12" height="12" fill="#ffd95a"/><rect x="2" y="2" width="5" height="2" fill="#fff3a8"/><rect x="2" y="4" width="2" height="3" fill="#fff3a8"/><rect x="10" y="12" width="4" height="2" fill="#c98812"/><rect x="12" y="9" width="2" height="5" fill="#c98812"/><rect x="1" y="14" width="14" height="1" fill="#a86d0a"/><rect x="14" y="1" width="1" height="14" fill="#a86d0a"/></svg></div><div class="slot" title="Яблоко"><svg viewBox="0 0 16 16"><rect x="7" y="1" width="2" height="3" fill="#6b4423"/><rect x="9" y="1" width="3" height="2" fill="#4aa83b"/><rect x="4" y="4" width="8" height="2" fill="#d62828"/><rect x="3" y="6" width="10" height="6" fill="#e63946"/><rect x="4" y="12" width="8" height="2" fill="#b51c27"/><rect x="5" y="14" width="2" height="1" fill="#8f141d"/><rect x="9" y="14" width="2" height="1" fill="#8f141d"/><rect x="4" y="6" width="2" height="3" fill="#ff758f"/><rect x="5" y="5" width="1" height="1" fill="#ffb3c1"/></svg></div><div class="slot" title="Золотой блок"><svg viewBox="0 0 16 16"><rect width="16" height="16" fill="#d9a120"/><rect x="1" y="1" width="14" height="14" fill="#f7c93e"/><rect x="2" y="2" width="12" height="12" fill="#ffd95a"/><rect x="2" y="2" width="5" height="2" fill="#fff3a8"/><rect x="2" y="4" width="2" height="3" fill="#fff3a8"/><rect x="10" y="12" width="4" height="2" fill="#c98812"/><rect x="12" y="9" width="2" height="5" fill="#c98812"/><rect x="1" y="14" width="14" height="1" fill="#a86d0a"/><rect x="14" y="1" width="1" height="14" fill="#a86d0a"/></svg></div>
+              <div class="slot" title="Золотой блок"><svg viewBox="0 0 16 16"><rect width="16" height="16" fill="#d9a120"/><rect x="1" y="1" width="14" height="14" fill="#f7c93e"/><rect x="2" y="2" width="12" height="12" fill="#ffd95a"/><rect x="2" y="2" width="5" height="2" fill="#fff3a8"/><rect x="2" y="4" width="2" height="3" fill="#fff3a8"/><rect x="10" y="12" width="4" height="2" fill="#c98812"/><rect x="12" y="9" width="2" height="5" fill="#c98812"/><rect x="1" y="14" width="14" height="1" fill="#a86d0a"/><rect x="14" y="1" width="1" height="14" fill="#a86d0a"/></svg></div><div class="slot" title="Золотой блок"><svg viewBox="0 0 16 16"><rect width="16" height="16" fill="#d9a120"/><rect x="1" y="1" width="14" height="14" fill="#f7c93e"/><rect x="2" y="2" width="12" height="12" fill="#ffd95a"/><rect x="2" y="2" width="5" height="2" fill="#fff3a8"/><rect x="2" y="4" width="2" height="3" fill="#fff3a8"/><rect x="10" y="12" width="4" height="2" fill="#c98812"/><rect x="12" y="9" width="2" height="5" fill="#c98812"/><rect x="1" y="14" width="14" height="1" fill="#a86d0a"/><rect x="14" y="1" width="1" height="14" fill="#a86d0a"/></svg></div><div class="slot" title="Золотой блок"><svg viewBox="0 0 16 16"><rect width="16" height="16" fill="#d9a120"/><rect x="1" y="1" width="14" height="14" fill="#f7c93e"/><rect x="2" y="2" width="12" height="12" fill="#ffd95a"/><rect x="2" y="2" width="5" height="2" fill="#fff3a8"/><rect x="2" y="4" width="2" height="3" fill="#fff3a8"/><rect x="10" y="12" width="4" height="2" fill="#c98812"/><rect x="12" y="9" width="2" height="5" fill="#c98812"/><rect x="1" y="14" width="14" height="1" fill="#a86d0a"/><rect x="14" y="1" width="1" height="14" fill="#a86d0a"/></svg></div>
             </div>
             <div class="craft-arrow">➜</div>
-            <div class="slot result" title="Зачарованное золотое яблоко">🍏</div>
+            <div class="slot result" title="Зачарованное золотое яблоко"><svg viewBox="0 0 16 16"><rect x="7" y="1" width="2" height="3" fill="#6b4423"/><rect x="9" y="1" width="3" height="2" fill="#a855f7"/><rect x="4" y="4" width="8" height="2" fill="#f59e0b"/><rect x="3" y="6" width="10" height="6" fill="#facc15"/><rect x="4" y="12" width="8" height="2" fill="#ca8a04"/><rect x="5" y="14" width="2" height="1" fill="#a16207"/><rect x="9" y="14" width="2" height="1" fill="#a16207"/><rect x="4" y="6" width="2" height="4" fill="#fef08a"/><rect x="9" y="6" width="3" height="2" fill="#e879f9" opacity="0.75"/><rect x="6" y="10" width="4" height="2" fill="#c084fc" opacity="0.6"/></svg></div>
           </div>
-          <div class="craft-recipe-text"><strong>8× Золотой блок</strong> + <strong>1× Яблоко</strong> — вернули легендарный классический крафт чарки!</div>
+          <div class="craft-recipe-text"><strong>8× Золотой блок</strong> + <strong>1× Яблоко</strong> — старый крафт зачарованного яблока из 8 золотых блоков.</div>
         </div>
 
         <!-- 2. Обсидиан -->
@@ -838,11 +840,11 @@
           <div class="craft-row">
             <div class="craft-grid">
               <div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div>
-              <div class="slot" title="Ведро воды">💧</div><div class="slot" title="Булыжник">🔲</div><div class="slot" title="Ведро лавы">🌋</div>
+              <div class="slot" title="Ведро воды"><svg viewBox="0 0 16 16"><rect x="3" y="3" width="10" height="2" fill="#94a3b8"/><rect x="4" y="5" width="8" height="3" fill="#2563eb"/><rect x="5" y="5" width="3" height="2" fill="#60a5fa"/><rect x="3" y="6" width="1" height="7" fill="#64748b"/><rect x="12" y="6" width="1" height="7" fill="#475569"/><rect x="4" y="8" width="8" height="5" fill="#cbd5e1"/><rect x="5" y="9" width="2" height="3" fill="#f1f5f9"/><rect x="10" y="8" width="2" height="5" fill="#94a3b8"/><rect x="4" y="13" width="8" height="2" fill="#64748b"/></svg></div><div class="slot" title="Булыжник"><svg viewBox="0 0 16 16"><rect width="16" height="16" fill="#475569"/><rect x="1" y="1" width="6" height="4" fill="#94a3b8"/><rect x="8" y="1" width="7" height="5" fill="#7d8794"/><rect x="1" y="6" width="4" height="5" fill="#64748b"/><rect x="6" y="7" width="5" height="4" fill="#9aa5b1"/><rect x="12" y="7" width="3" height="4" fill="#6b7280"/><rect x="1" y="12" width="7" height="3" fill="#8b95a5"/><rect x="9" y="12" width="6" height="3" fill="#717b8a"/></svg></div><div class="slot" title="Ведро лавы"><svg viewBox="0 0 16 16"><rect x="3" y="3" width="10" height="2" fill="#94a3b8"/><rect x="4" y="5" width="8" height="3" fill="#ea580c"/><rect x="5" y="5" width="4" height="2" fill="#facc15"/><rect x="3" y="6" width="1" height="7" fill="#64748b"/><rect x="12" y="6" width="1" height="7" fill="#475569"/><rect x="4" y="8" width="8" height="5" fill="#cbd5e1"/><rect x="5" y="9" width="2" height="3" fill="#f1f5f9"/><rect x="10" y="8" width="2" height="5" fill="#94a3b8"/><rect x="4" y="13" width="8" height="2" fill="#64748b"/></svg></div>
               <div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div>
             </div>
             <div class="craft-arrow">➜</div>
-            <div class="slot result" title="Обсидиан">⬛</div>
+            <div class="slot result" title="Обсидиан"><svg viewBox="0 0 16 16"><rect width="16" height="16" fill="#0f0a1a"/><rect x="1" y="1" width="5" height="5" fill="#231638"/><rect x="7" y="2" width="6" height="4" fill="#1b112c"/><rect x="2" y="8" width="4" height="5" fill="#311f52"/><rect x="8" y="8" width="5" height="6" fill="#1e1333"/><rect x="11" y="3" width="3" height="3" fill="#432874"/><rect x="4" y="11" width="3" height="3" fill="#2a1946"/></svg></div>
           </div>
           <div class="craft-recipe-text"><strong>Ведро воды</strong> + <strong>Булыжник</strong> + <strong>Ведро лавы</strong> — удобно, когда нужен обсидиан на базе.</div>
         </div>
@@ -856,11 +858,11 @@
           <div class="craft-row">
             <div class="craft-grid">
               <div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div>
-              <div class="slot" title="Обсидиан">⬛</div><div class="slot" title="Ведро воды">💧</div><div class="slot empty"></div>
+              <div class="slot" title="Обсидиан"><svg viewBox="0 0 16 16"><rect width="16" height="16" fill="#0f0a1a"/><rect x="1" y="1" width="5" height="5" fill="#231638"/><rect x="7" y="2" width="6" height="4" fill="#1b112c"/><rect x="2" y="8" width="4" height="5" fill="#311f52"/><rect x="8" y="8" width="5" height="6" fill="#1e1333"/><rect x="11" y="3" width="3" height="3" fill="#432874"/><rect x="4" y="11" width="3" height="3" fill="#2a1946"/></svg></div><div class="slot" title="Ведро воды"><svg viewBox="0 0 16 16"><rect x="3" y="3" width="10" height="2" fill="#94a3b8"/><rect x="4" y="5" width="8" height="3" fill="#2563eb"/><rect x="5" y="5" width="3" height="2" fill="#60a5fa"/><rect x="3" y="6" width="1" height="7" fill="#64748b"/><rect x="12" y="6" width="1" height="7" fill="#475569"/><rect x="4" y="8" width="8" height="5" fill="#cbd5e1"/><rect x="5" y="9" width="2" height="3" fill="#f1f5f9"/><rect x="10" y="8" width="2" height="5" fill="#94a3b8"/><rect x="4" y="13" width="8" height="2" fill="#64748b"/></svg></div><div class="slot empty"></div>
               <div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div>
             </div>
             <div class="craft-arrow">➜</div>
-            <div class="slot result" title="Плачущий обсидиан">🟪</div>
+            <div class="slot result" title="Плачущий обсидиан"><svg viewBox="0 0 16 16"><rect width="16" height="16" fill="#0f0a1a"/><rect x="1" y="1" width="6" height="5" fill="#231638"/><rect x="8" y="2" width="6" height="5" fill="#1d1230"/><rect x="2" y="8" width="5" height="6" fill="#2a1847"/><rect x="9" y="9" width="5" height="5" fill="#1d1230"/><rect x="2" y="3" width="2" height="5" fill="#a855f7"/><rect x="3" y="8" width="1" height="3" fill="#d946ef"/><rect x="10" y="2" width="2" height="4" fill="#c084fc"/><rect x="11" y="7" width="2" height="4" fill="#9333ea"/><rect x="6" y="10" width="2" height="3" fill="#e879f9"/></svg></div>
           </div>
           <div class="craft-recipe-text"><strong>1× Обсидиан</strong> + <strong>1× Ведро воды</strong> — быстрый крафт для якорей возрождения в PvP.</div>
         </div>
@@ -873,12 +875,12 @@
           </div>
           <div class="craft-row">
             <div class="craft-grid">
-              <div class="slot" title="Незеритовый блок">🟫</div><div class="slot" title="Незеритовый блок">🟫</div><div class="slot" title="Незеритовый блок">🟫</div>
-              <div class="slot empty"></div><div class="slot" title="Призмарин">💎</div><div class="slot empty"></div>
-              <div class="slot empty"></div><div class="slot" title="Призмарин">💎</div><div class="slot empty"></div>
+              <div class="slot" title="Незеритовый блок"><svg viewBox="0 0 16 16"><rect width="16" height="16" fill="#2b2629"/><rect x="1" y="1" width="14" height="14" fill="#423b3f"/><rect x="3" y="3" width="10" height="10" fill="#352f33"/><rect x="4" y="4" width="8" height="2" fill="#595055"/><rect x="4" y="4" width="2" height="6" fill="#595055"/><rect x="6" y="6" width="4" height="4" fill="#282326"/><rect x="10" y="10" width="3" height="3" fill="#1f1b1d"/></svg></div><div class="slot" title="Незеритовый блок"><svg viewBox="0 0 16 16"><rect width="16" height="16" fill="#2b2629"/><rect x="1" y="1" width="14" height="14" fill="#423b3f"/><rect x="3" y="3" width="10" height="10" fill="#352f33"/><rect x="4" y="4" width="8" height="2" fill="#595055"/><rect x="4" y="4" width="2" height="6" fill="#595055"/><rect x="6" y="6" width="4" height="4" fill="#282326"/><rect x="10" y="10" width="3" height="3" fill="#1f1b1d"/></svg></div><div class="slot" title="Незеритовый блок"><svg viewBox="0 0 16 16"><rect width="16" height="16" fill="#2b2629"/><rect x="1" y="1" width="14" height="14" fill="#423b3f"/><rect x="3" y="3" width="10" height="10" fill="#352f33"/><rect x="4" y="4" width="8" height="2" fill="#595055"/><rect x="4" y="4" width="2" height="6" fill="#595055"/><rect x="6" y="6" width="4" height="4" fill="#282326"/><rect x="10" y="10" width="3" height="3" fill="#1f1b1d"/></svg></div>
+              <div class="slot empty"></div><div class="slot" title="Призмарин"><svg viewBox="0 0 16 16"><rect width="16" height="16" fill="#2f6f68"/><rect x="1" y="1" width="6" height="5" fill="#4ca69a"/><rect x="8" y="1" width="7" height="4" fill="#3d8f85"/><rect x="1" y="7" width="4" height="4" fill="#63c2b5"/><rect x="6" y="6" width="5" height="5" fill="#429c91"/><rect x="12" y="6" width="3" height="6" fill="#58b7aa"/><rect x="2" y="12" width="6" height="3" fill="#3a867d"/><rect x="9" y="12" width="6" height="3" fill="#68cfc1"/></svg></div><div class="slot empty"></div>
+              <div class="slot empty"></div><div class="slot" title="Призмарин"><svg viewBox="0 0 16 16"><rect width="16" height="16" fill="#2f6f68"/><rect x="1" y="1" width="6" height="5" fill="#4ca69a"/><rect x="8" y="1" width="7" height="4" fill="#3d8f85"/><rect x="1" y="7" width="4" height="4" fill="#63c2b5"/><rect x="6" y="6" width="5" height="5" fill="#429c91"/><rect x="12" y="6" width="3" height="6" fill="#58b7aa"/><rect x="2" y="12" width="6" height="3" fill="#3a867d"/><rect x="9" y="12" width="6" height="3" fill="#68cfc1"/></svg></div><div class="slot empty"></div>
             </div>
             <div class="craft-arrow">➜</div>
-            <div class="slot result" title="Трезубец">🔱</div>
+            <div class="slot result" title="Трезубец"><svg viewBox="0 0 16 16"><rect x="3" y="2" width="2" height="4" fill="#7dd3fc"/><rect x="7" y="1" width="2" height="5" fill="#7dd3fc"/><rect x="11" y="2" width="2" height="4" fill="#7dd3fc"/><rect x="4" y="5" width="8" height="2" fill="#38bdf8"/><rect x="7" y="7" width="2" height="8" fill="#0d9488"/><rect x="7" y="13" width="2" height="2" fill="#115e59"/><rect x="7" y="2" width="1" height="3" fill="#e0f2fe"/></svg></div>
           </div>
           <div class="craft-recipe-text"><strong>3× Незеритовый блок</strong> + <strong>2× Призмарин</strong> — не нужно часами ждать дроп с утопленников!</div>
         </div>
@@ -891,12 +893,12 @@
           </div>
           <div class="craft-row">
             <div class="craft-grid">
-              <div class="slot" title="Чернит">◼</div><div class="slot" title="Чернит">◼</div><div class="slot" title="Чернит">◼</div>
-              <div class="slot" title="Чернит">◼</div><div class="slot" title="Незеритовый блок">🟫</div><div class="slot" title="Чернит">◼</div>
-              <div class="slot" title="Чернит">◼</div><div class="slot" title="Чернит">◼</div><div class="slot" title="Чернит">◼</div>
+              <div class="slot" title="Чернит"><svg viewBox="0 0 16 16"><rect width="16" height="16" fill="#1d1a21"/><rect x="1" y="1" width="5" height="5" fill="#2e2934"/><rect x="7" y="1" width="8" height="4" fill="#26222b"/><rect x="2" y="7" width="6" height="4" fill="#38323e"/><rect x="9" y="6" width="5" height="5" fill="#2d2832"/><rect x="1" y="12" width="7" height="3" fill="#26212b"/><rect x="9" y="12" width="6" height="3" fill="#3a3340"/></svg></div><div class="slot" title="Чернит"><svg viewBox="0 0 16 16"><rect width="16" height="16" fill="#1d1a21"/><rect x="1" y="1" width="5" height="5" fill="#2e2934"/><rect x="7" y="1" width="8" height="4" fill="#26222b"/><rect x="2" y="7" width="6" height="4" fill="#38323e"/><rect x="9" y="6" width="5" height="5" fill="#2d2832"/><rect x="1" y="12" width="7" height="3" fill="#26212b"/><rect x="9" y="12" width="6" height="3" fill="#3a3340"/></svg></div><div class="slot" title="Чернит"><svg viewBox="0 0 16 16"><rect width="16" height="16" fill="#1d1a21"/><rect x="1" y="1" width="5" height="5" fill="#2e2934"/><rect x="7" y="1" width="8" height="4" fill="#26222b"/><rect x="2" y="7" width="6" height="4" fill="#38323e"/><rect x="9" y="6" width="5" height="5" fill="#2d2832"/><rect x="1" y="12" width="7" height="3" fill="#26212b"/><rect x="9" y="12" width="6" height="3" fill="#3a3340"/></svg></div>
+              <div class="slot" title="Чернит"><svg viewBox="0 0 16 16"><rect width="16" height="16" fill="#1d1a21"/><rect x="1" y="1" width="5" height="5" fill="#2e2934"/><rect x="7" y="1" width="8" height="4" fill="#26222b"/><rect x="2" y="7" width="6" height="4" fill="#38323e"/><rect x="9" y="6" width="5" height="5" fill="#2d2832"/><rect x="1" y="12" width="7" height="3" fill="#26212b"/><rect x="9" y="12" width="6" height="3" fill="#3a3340"/></svg></div><div class="slot" title="Незеритовый блок"><svg viewBox="0 0 16 16"><rect width="16" height="16" fill="#2b2629"/><rect x="1" y="1" width="14" height="14" fill="#423b3f"/><rect x="3" y="3" width="10" height="10" fill="#352f33"/><rect x="4" y="4" width="8" height="2" fill="#595055"/><rect x="4" y="4" width="2" height="6" fill="#595055"/><rect x="6" y="6" width="4" height="4" fill="#282326"/><rect x="10" y="10" width="3" height="3" fill="#1f1b1d"/></svg></div><div class="slot" title="Чернит"><svg viewBox="0 0 16 16"><rect width="16" height="16" fill="#1d1a21"/><rect x="1" y="1" width="5" height="5" fill="#2e2934"/><rect x="7" y="1" width="8" height="4" fill="#26222b"/><rect x="2" y="7" width="6" height="4" fill="#38323e"/><rect x="9" y="6" width="5" height="5" fill="#2d2832"/><rect x="1" y="12" width="7" height="3" fill="#26212b"/><rect x="9" y="12" width="6" height="3" fill="#3a3340"/></svg></div>
+              <div class="slot" title="Чернит"><svg viewBox="0 0 16 16"><rect width="16" height="16" fill="#1d1a21"/><rect x="1" y="1" width="5" height="5" fill="#2e2934"/><rect x="7" y="1" width="8" height="4" fill="#26222b"/><rect x="2" y="7" width="6" height="4" fill="#38323e"/><rect x="9" y="6" width="5" height="5" fill="#2d2832"/><rect x="1" y="12" width="7" height="3" fill="#26212b"/><rect x="9" y="12" width="6" height="3" fill="#3a3340"/></svg></div><div class="slot" title="Чернит"><svg viewBox="0 0 16 16"><rect width="16" height="16" fill="#1d1a21"/><rect x="1" y="1" width="5" height="5" fill="#2e2934"/><rect x="7" y="1" width="8" height="4" fill="#26222b"/><rect x="2" y="7" width="6" height="4" fill="#38323e"/><rect x="9" y="6" width="5" height="5" fill="#2d2832"/><rect x="1" y="12" width="7" height="3" fill="#26212b"/><rect x="9" y="12" width="6" height="3" fill="#3a3340"/></svg></div><div class="slot" title="Чернит"><svg viewBox="0 0 16 16"><rect width="16" height="16" fill="#1d1a21"/><rect x="1" y="1" width="5" height="5" fill="#2e2934"/><rect x="7" y="1" width="8" height="4" fill="#26222b"/><rect x="2" y="7" width="6" height="4" fill="#38323e"/><rect x="9" y="6" width="5" height="5" fill="#2d2832"/><rect x="1" y="12" width="7" height="3" fill="#26212b"/><rect x="9" y="12" width="6" height="3" fill="#3a3340"/></svg></div>
             </div>
             <div class="craft-arrow">➜</div>
-            <div class="slot result" title="Череп визер-скелета">💀</div>
+            <div class="slot result" title="Череп визер-скелета"><svg viewBox="0 0 16 16"><rect x="3" y="2" width="10" height="11" fill="#2c2a2e"/><rect x="4" y="3" width="8" height="3" fill="#3f3b42"/><rect x="4" y="7" width="3" height="2" fill="#0d0c0e"/><rect x="9" y="7" width="3" height="2" fill="#0d0c0e"/><rect x="7" y="9" width="2" height="2" fill="#0d0c0e"/><rect x="4" y="11" width="8" height="2" fill="#1e1c20"/><rect x="5" y="11" width="1" height="2" fill="#4f4a52"/><rect x="7" y="11" width="2" height="2" fill="#4f4a52"/><rect x="10" y="11" width="1" height="2" fill="#4f4a52"/></svg></div>
           </div>
           <div class="craft-recipe-text"><strong>8× Чернит</strong> + <strong>1× Незеритовый блок</strong> — гарантированный крафт черепа для маяка.</div>
         </div>
@@ -909,12 +911,12 @@
           </div>
           <div class="craft-row">
             <div class="craft-grid">
-              <div class="slot" title="Блок сушёной ламинарии">🟩</div><div class="slot" title="Блок сушёной ламинарии">🟩</div><div class="slot" title="Блок сушёной ламинарии">🟩</div>
-              <div class="slot" title="Блок сушёной ламинарии">🟩</div><div class="slot" title="Алмазный блок">💠</div><div class="slot" title="Блок сушёной ламинарии">🟩</div>
-              <div class="slot" title="Блок сушёной ламинарии">🟩</div><div class="slot" title="Блок сушёной ламинарии">🟩</div><div class="slot" title="Блок сушёной ламинарии">🟩</div>
+              <div class="slot" title="Блок сушёной ламинарии"><svg viewBox="0 0 16 16"><rect width="16" height="16" fill="#1f2e18"/><rect x="1" y="1" width="14" height="14" fill="#304823"/><rect x="2" y="2" width="12" height="12" fill="#3c5a2c"/><rect x="0" y="7" width="16" height="2" fill="#a88b5b"/><rect x="7" y="0" width="2" height="16" fill="#927549"/><rect x="2" y="3" width="3" height="2" fill="#4e7538"/><rect x="10" y="10" width="3" height="3" fill="#26391b"/></svg></div><div class="slot" title="Блок сушёной ламинарии"><svg viewBox="0 0 16 16"><rect width="16" height="16" fill="#1f2e18"/><rect x="1" y="1" width="14" height="14" fill="#304823"/><rect x="2" y="2" width="12" height="12" fill="#3c5a2c"/><rect x="0" y="7" width="16" height="2" fill="#a88b5b"/><rect x="7" y="0" width="2" height="16" fill="#927549"/><rect x="2" y="3" width="3" height="2" fill="#4e7538"/><rect x="10" y="10" width="3" height="3" fill="#26391b"/></svg></div><div class="slot" title="Блок сушёной ламинарии"><svg viewBox="0 0 16 16"><rect width="16" height="16" fill="#1f2e18"/><rect x="1" y="1" width="14" height="14" fill="#304823"/><rect x="2" y="2" width="12" height="12" fill="#3c5a2c"/><rect x="0" y="7" width="16" height="2" fill="#a88b5b"/><rect x="7" y="0" width="2" height="16" fill="#927549"/><rect x="2" y="3" width="3" height="2" fill="#4e7538"/><rect x="10" y="10" width="3" height="3" fill="#26391b"/></svg></div>
+              <div class="slot" title="Блок сушёной ламинарии"><svg viewBox="0 0 16 16"><rect width="16" height="16" fill="#1f2e18"/><rect x="1" y="1" width="14" height="14" fill="#304823"/><rect x="2" y="2" width="12" height="12" fill="#3c5a2c"/><rect x="0" y="7" width="16" height="2" fill="#a88b5b"/><rect x="7" y="0" width="2" height="16" fill="#927549"/><rect x="2" y="3" width="3" height="2" fill="#4e7538"/><rect x="10" y="10" width="3" height="3" fill="#26391b"/></svg></div><div class="slot" title="Алмазный блок"><svg viewBox="0 0 16 16"><rect width="16" height="16" fill="#1f9bb8"/><rect x="1" y="1" width="14" height="14" fill="#4fd9e8"/><rect x="2" y="2" width="12" height="12" fill="#67e8f9"/><rect x="2" y="2" width="6" height="2" fill="#cffafe"/><rect x="2" y="4" width="2" height="4" fill="#cffafe"/><rect x="10" y="12" width="4" height="2" fill="#0891b2"/><rect x="12" y="9" width="2" height="5" fill="#0891b2"/></svg></div><div class="slot" title="Блок сушёной ламинарии"><svg viewBox="0 0 16 16"><rect width="16" height="16" fill="#1f2e18"/><rect x="1" y="1" width="14" height="14" fill="#304823"/><rect x="2" y="2" width="12" height="12" fill="#3c5a2c"/><rect x="0" y="7" width="16" height="2" fill="#a88b5b"/><rect x="7" y="0" width="2" height="16" fill="#927549"/><rect x="2" y="3" width="3" height="2" fill="#4e7538"/><rect x="10" y="10" width="3" height="3" fill="#26391b"/></svg></div>
+              <div class="slot" title="Блок сушёной ламинарии"><svg viewBox="0 0 16 16"><rect width="16" height="16" fill="#1f2e18"/><rect x="1" y="1" width="14" height="14" fill="#304823"/><rect x="2" y="2" width="12" height="12" fill="#3c5a2c"/><rect x="0" y="7" width="16" height="2" fill="#a88b5b"/><rect x="7" y="0" width="2" height="16" fill="#927549"/><rect x="2" y="3" width="3" height="2" fill="#4e7538"/><rect x="10" y="10" width="3" height="3" fill="#26391b"/></svg></div><div class="slot" title="Блок сушёной ламинарии"><svg viewBox="0 0 16 16"><rect width="16" height="16" fill="#1f2e18"/><rect x="1" y="1" width="14" height="14" fill="#304823"/><rect x="2" y="2" width="12" height="12" fill="#3c5a2c"/><rect x="0" y="7" width="16" height="2" fill="#a88b5b"/><rect x="7" y="0" width="2" height="16" fill="#927549"/><rect x="2" y="3" width="3" height="2" fill="#4e7538"/><rect x="10" y="10" width="3" height="3" fill="#26391b"/></svg></div><div class="slot" title="Блок сушёной ламинарии"><svg viewBox="0 0 16 16"><rect width="16" height="16" fill="#1f2e18"/><rect x="1" y="1" width="14" height="14" fill="#304823"/><rect x="2" y="2" width="12" height="12" fill="#3c5a2c"/><rect x="0" y="7" width="16" height="2" fill="#a88b5b"/><rect x="7" y="0" width="2" height="16" fill="#927549"/><rect x="2" y="3" width="3" height="2" fill="#4e7538"/><rect x="10" y="10" width="3" height="3" fill="#26391b"/></svg></div>
             </div>
             <div class="craft-arrow">➜</div>
-            <div class="slot result" title="Щиток ×2">🐢<span class="slot-qty">2</span></div>
+            <div class="slot result" title="Щиток ×2"><svg viewBox="0 0 16 16"><rect x="4" y="4" width="8" height="2" fill="#4ade80"/><rect x="2" y="6" width="12" height="5" fill="#22c55e"/><rect x="3" y="11" width="10" height="2" fill="#15803d"/><rect x="5" y="6" width="3" height="3" fill="#86efac"/><rect x="9" y="7" width="3" height="3" fill="#16a34a"/></svg><span class="slot-qty">2</span></div>
           </div>
           <div class="craft-recipe-text"><strong>8× Блок сушёной ламинарии</strong> + <strong>1× Алмазный блок</strong> — сразу <strong>2 щитка</strong> на шлем!</div>
         </div>
@@ -927,12 +929,12 @@
           </div>
           <div class="craft-row">
             <div class="craft-grid">
-              <div class="slot" title="Изумруд">💚</div><div class="slot" title="Изумруд">💚</div><div class="slot" title="Изумруд">💚</div>
-              <div class="slot" title="Изумруд">💚</div><div class="slot" title="Бутылочка">🧪</div><div class="slot" title="Изумруд">💚</div>
-              <div class="slot" title="Изумруд">💚</div><div class="slot" title="Изумруд">💚</div><div class="slot" title="Изумруд">💚</div>
+              <div class="slot" title="Изумруд"><svg viewBox="0 0 16 16"><rect x="5" y="2" width="6" height="2" fill="#86efac"/><rect x="4" y="4" width="8" height="8" fill="#22c55e"/><rect x="5" y="12" width="6" height="2" fill="#15803d"/><rect x="5" y="4" width="3" height="4" fill="#bbf7d0"/><rect x="9" y="8" width="2" height="4" fill="#166534"/></svg></div><div class="slot" title="Изумруд"><svg viewBox="0 0 16 16"><rect x="5" y="2" width="6" height="2" fill="#86efac"/><rect x="4" y="4" width="8" height="8" fill="#22c55e"/><rect x="5" y="12" width="6" height="2" fill="#15803d"/><rect x="5" y="4" width="3" height="4" fill="#bbf7d0"/><rect x="9" y="8" width="2" height="4" fill="#166534"/></svg></div><div class="slot" title="Изумруд"><svg viewBox="0 0 16 16"><rect x="5" y="2" width="6" height="2" fill="#86efac"/><rect x="4" y="4" width="8" height="8" fill="#22c55e"/><rect x="5" y="12" width="6" height="2" fill="#15803d"/><rect x="5" y="4" width="3" height="4" fill="#bbf7d0"/><rect x="9" y="8" width="2" height="4" fill="#166534"/></svg></div>
+              <div class="slot" title="Изумруд"><svg viewBox="0 0 16 16"><rect x="5" y="2" width="6" height="2" fill="#86efac"/><rect x="4" y="4" width="8" height="8" fill="#22c55e"/><rect x="5" y="12" width="6" height="2" fill="#15803d"/><rect x="5" y="4" width="3" height="4" fill="#bbf7d0"/><rect x="9" y="8" width="2" height="4" fill="#166534"/></svg></div><div class="slot" title="Бутылочка"><svg viewBox="0 0 16 16"><rect x="6" y="1" width="4" height="2" fill="#92623a"/><rect x="6" y="3" width="4" height="3" fill="#cbd5e1"/><rect x="4" y="6" width="8" height="7" fill="#94a3b8"/><rect x="5" y="7" width="6" height="5" fill="#e2e8f0" opacity="0.75"/><rect x="5" y="7" width="2" height="4" fill="#ffffff"/></svg></div><div class="slot" title="Изумруд"><svg viewBox="0 0 16 16"><rect x="5" y="2" width="6" height="2" fill="#86efac"/><rect x="4" y="4" width="8" height="8" fill="#22c55e"/><rect x="5" y="12" width="6" height="2" fill="#15803d"/><rect x="5" y="4" width="3" height="4" fill="#bbf7d0"/><rect x="9" y="8" width="2" height="4" fill="#166534"/></svg></div>
+              <div class="slot" title="Изумруд"><svg viewBox="0 0 16 16"><rect x="5" y="2" width="6" height="2" fill="#86efac"/><rect x="4" y="4" width="8" height="8" fill="#22c55e"/><rect x="5" y="12" width="6" height="2" fill="#15803d"/><rect x="5" y="4" width="3" height="4" fill="#bbf7d0"/><rect x="9" y="8" width="2" height="4" fill="#166534"/></svg></div><div class="slot" title="Изумруд"><svg viewBox="0 0 16 16"><rect x="5" y="2" width="6" height="2" fill="#86efac"/><rect x="4" y="4" width="8" height="8" fill="#22c55e"/><rect x="5" y="12" width="6" height="2" fill="#15803d"/><rect x="5" y="4" width="3" height="4" fill="#bbf7d0"/><rect x="9" y="8" width="2" height="4" fill="#166534"/></svg></div><div class="slot" title="Изумруд"><svg viewBox="0 0 16 16"><rect x="5" y="2" width="6" height="2" fill="#86efac"/><rect x="4" y="4" width="8" height="8" fill="#22c55e"/><rect x="5" y="12" width="6" height="2" fill="#15803d"/><rect x="5" y="4" width="3" height="4" fill="#bbf7d0"/><rect x="9" y="8" width="2" height="4" fill="#166534"/></svg></div>
             </div>
             <div class="craft-arrow">➜</div>
-            <div class="slot result" title="Пузырёк опыта ×16">✨<span class="slot-qty">16</span></div>
+            <div class="slot result" title="Пузырёк опыта ×16"><svg viewBox="0 0 16 16"><rect x="6" y="1" width="4" height="2" fill="#92623a"/><rect x="6" y="3" width="4" height="3" fill="#cbd5e1"/><rect x="4" y="6" width="8" height="7" fill="#94a3b8"/><rect x="5" y="7" width="6" height="5" fill="#a3e635"/><rect x="5" y="8" width="6" height="4" fill="#facc15"/><rect x="5" y="7" width="2" height="3" fill="#fef9c3"/></svg><span class="slot-qty">16</span></div>
           </div>
           <div class="craft-recipe-text"><strong>8× Изумруд</strong> + <strong>1× Пустая бутылочка</strong> — быстро копи опыт на скрещивание сфер и Починку II.</div>
         </div>
@@ -940,7 +942,7 @@
         <!-- 8. Апгрейд кирок в наковальне -->
         <div class="craft-card span-2" id="pick-upgrade-card">
           <div class="craft-head">
-            <div class="craft-title">⚒ Апгрейд кирок прямо в наковальне</div>
+            <div class="craft-title">Апгрейд кирок в наковальне</div>
             <span class="craft-out-badge" style="color:var(--diamond); border-color:rgba(56,189,248,0.4); background:var(--diamond-soft);">3 уровня XP</span>
           </div>
           <p class="card-text" style="margin-bottom:10px;">Не трать заново чары — прокачай материал кирки в наковальне за <strong>3 уровня опыта</strong>:</p>
@@ -955,7 +957,7 @@
       </div>
 
       <!-- Скрещивание сфер и тотемов -->
-      <h3 class="sub-h" id="forge">🔮 Скрещивание сфер и тотемов в наковальне за опыт</h3>
+      <h3 class="sub-h" id="forge">Скрещивание сфер и тотемов за опыт</h3>
       <div class="merge-chain">
         <div class="merge-box">
           <div class="tier-badge" style="background:var(--purple-soft); color:var(--purple); border:1px solid rgba(192,132,252,0.4);">СФЕРЫ (QweMascots)</div>
@@ -1013,7 +1015,7 @@
 
       <div class="grid-3">
         <div class="tilt-card stagger-item">
-          <div class="feat-icon red">⚔</div>
+          <div class="feat-icon red"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M14.5 17.5L3 6V3h3l11.5 11.5"/><path d="M13 19l6-6"/><path d="M16 16l4 4"/><path d="M19 21l2-2"/></svg></div>
           <div class="card-title">Боевые чары (VioEnchants)</div>
           <ul class="perk-list">
             <li><strong>Детекция (I–III)</strong> — свечение врага при ударе (меч/топор/лук/арбалет/трезубец)</li>
@@ -1028,7 +1030,7 @@
           </ul>
         </div>
         <div class="tilt-card stagger-item">
-          <div class="feat-icon green">⛏</div>
+          <div class="feat-icon green"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M14 10L4 20"/><path d="M14 4c4 0 6 2 6 6"/><path d="M9 5l10 10"/></svg></div>
           <div class="card-title">Добыча и инструменты</div>
           <ul class="perk-list">
             <li><strong>Бульдозер (I–III)</strong> — копает область 3×3, 5×5 и больше</li>
@@ -1042,7 +1044,7 @@
           </ul>
         </div>
         <div class="tilt-card stagger-item">
-          <div class="feat-icon purple">🛡</div>
+          <div class="feat-icon purple"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
           <div class="card-title">Броня, проклятия и защита</div>
           <ul class="perk-list">
             <li><strong>Попрыгун (I)</strong> — постоянная Прыгучесть в ботинках</li>
@@ -1059,7 +1061,7 @@
       </div>
 
       <div class="tilt-card stagger-item" style="margin-top:15px;">
-        <div class="card-title">⭐ Повышенные лимиты ванильных чар (TElevatedEnchants)</div>
+        <div class="card-title">Повышенные лимиты ванильных чар (TElevatedEnchants)</div>
         <p class="card-text">Соединяй книги и вещи выше ванильного предела прямо в наковальне. Актуальная версия конфига сервера:</p>
         <div class="ench-chips">
           <span class="ench-chip hot">Починка <span>II (2× ремонт / 4 прочн. за 1 XP)</span></span>
@@ -1097,18 +1099,18 @@
       </div>
 
       <div class="tabs">
-        <button class="tab-btn active" onclick="switchTab(this, 'tab-donate')">👑 Привилегии</button>
-        <button class="tab-btn" onclick="switchTab(this, 'tab-cases')">🎁 Кейсы (5)</button>
-        <button class="tab-btn" onclick="switchTab(this, 'tab-spheres')">🔮 Сферы и Тотемы</button>
-        <button class="tab-btn" onclick="switchTab(this, 'tab-weapons')">⚔ Оружие и Зелья</button>
-        <button class="tab-btn" onclick="switchTab(this, 'tab-traps')">⚡ Трапки</button>
-        <button class="tab-btn" onclick="switchTab(this, 'tab-spawners')">🥚 Спавнеры</button>
+        <button class="tab-btn active" onclick="switchTab(this, 'tab-donate')">Привилегии</button>
+        <button class="tab-btn" onclick="switchTab(this, 'tab-cases')">Кейсы (5)</button>
+        <button class="tab-btn" onclick="switchTab(this, 'tab-spheres')">Сферы и Тотемы</button>
+        <button class="tab-btn" onclick="switchTab(this, 'tab-weapons')">Оружие и Зелья</button>
+        <button class="tab-btn" onclick="switchTab(this, 'tab-traps')">Трапки</button>
+        <button class="tab-btn" onclick="switchTab(this, 'tab-spawners')">Спавнеры</button>
       </div>
 
       <!-- ДОНАТ -->
       <div id="tab-donate" class="tab-panel active">
         <div class="donate-pause-banner">
-          <div class="donate-pause-icon">⏸</div>
+          <div class="donate-pause-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg></div>
           <div>
             <div class="donate-pause-title">Донаты пока не принимаются — приём оплаты временно приостановлен</div>
             <div class="donate-pause-text">
@@ -1125,7 +1127,7 @@
               <span class="tier-badge" style="background: rgba(252,211,102,0.16); color: #FCD366; border: 1px solid rgba(252,211,102,0.35);">СТАРТ</span>
               <div class="card-title mc-terria" style="font-size:21px;">TERRIA</div>
               <div class="price-tag">99 ₽ <span>/ ориентировочная цена</span></div>
-              <div class="why-buy"><strong>Зачем брать:</strong> убирает всю стартовую рутину — не ищешь верстак и еду, видишь игроков рядом через радар, телепортируешься ближе к замесам и забираешь алмазный PvP-кит каждые 3 дня.</div>
+              <div class="why-buy"><strong>Что реально даёт:</strong> еда и верстак всегда под рукой, радар игроков рядом, канал RTP поближе к PvP и алмазный кит раз в 3 дня.</div>
               <ul class="perk-list">
                 <li><code>/feed</code> — моментально утоляет голод в походе</li>
                 <li><code>/craft</code> — карманный верстак в любом месте</li>
@@ -1136,7 +1138,7 @@
                 <li><code>/hat</code>, цветной чат (<code>&amp;a..</code>) и <strong>4 точки дома</strong></li>
               </ul>
               <div class="donate-unavailable-foot">
-                <div class="donate-disabled-btn">⏸ Приём оплаты временно закрыт</div>
+                <div class="donate-disabled-btn">Приём оплаты временно закрыт</div>
                 <div class="card-hint">Полный состав /kit terria →</div>
               </div>
             </div>
@@ -1149,7 +1151,7 @@
               <span class="tier-badge" style="background: rgba(72,202,228,0.16); color: #48cae4; border: 1px solid rgba(72,202,228,0.38);">ОПТИМУМ</span>
               <div class="card-title mc-mindery" style="font-size:21px;">MINDERY</div>
               <div class="price-tag">169 ₽ <span>/ ориентировочная цена</span></div>
-              <div class="why-buy"><strong>Зачем брать:</strong> лучший баланс цены и комфорта для активного PvP и грифа. Личный эндер-сундук в рейде спасает лут, <code>/heal</code> экономит еду/зелья, а <strong>незеритовый кит</strong> позволяет сразу выходить в бой!</div>
+              <div class="why-buy"><strong>Что реально даёт:</strong> <code>/ec</code> прямо в рейде чтобы не слить лут, <code>/heal</code> после боя и готовый незеритовый кит раз в 3 дня.</div>
               <ul class="perk-list">
                 <li><strong>Наследует всё из TERRIA</strong> (+ оба кита: <code>start</code> + <code>terria</code>)</li>
                 <li><code>/ec</code> — карманный эндер-сундук откуда угодно</li>
@@ -1159,7 +1161,7 @@
                 <li>Форматирование чата (<code>&amp;l</code>, <code>&amp;o</code>, <code>&amp;k</code>) и <strong>6 точек дома</strong></li>
               </ul>
               <div class="donate-unavailable-foot">
-                <div class="donate-disabled-btn">⏸ Приём оплаты временно закрыт</div>
+                <div class="donate-disabled-btn">Приём оплаты временно закрыт</div>
                 <div class="card-hint">Полный состав /kit mindery →</div>
               </div>
             </div>
@@ -1172,7 +1174,7 @@
               <span class="tier-badge" style="background: rgba(114,9,183,0.25); color: #A0E5FF; border: 1px solid rgba(76,201,240,0.45);">МАКСИМУМ</span>
               <div class="card-title mc-factoria" style="font-size:21px;">FACTORIA</div>
               <div class="price-tag">319 ₽ <span>/ ориентировочная цена</span></div>
-              <div class="why-buy"><strong>Зачем брать:</strong> полный максимум комфорта: полёт <code>/fly</code> для стройки баз и ферм, мгновенная починка всего инвентаря <code>/repair all</code> (экономит часы у фермы опыта!), вход на полный сервер и самый жирный незерит-кит с чар-яблоками.</div>
+              <div class="why-buy"><strong>Что реально даёт:</strong> <code>/fly</code> для стройки, <code>/repair all</code> на весь инвентарь, вход на забитый сервер и топовый незерит-кит с чарками.</div>
               <ul class="perk-list">
                 <li><strong>Наследует TERRIA + MINDERY</strong> (забираешь все 4 кита!)</li>
                 <li><code>/fly</code> — полёт для строительства и передвижения</li>
@@ -1182,7 +1184,7 @@
                 <li>Вход без очереди на полный сервер и <strong>9 точек дома</strong></li>
               </ul>
               <div class="donate-unavailable-foot">
-                <div class="donate-disabled-btn">⏸ Приём оплаты временно закрыт</div>
+                <div class="donate-disabled-btn">Приём оплаты временно закрыт</div>
                 <div class="card-hint">Полный состав /kit factoria →</div>
               </div>
             </div>
@@ -1202,23 +1204,23 @@
             <div class="chance-row"><span>FACTORIA (30 дн.)</span><span class="chance-val jackpot">10%</span></div>
           </div>
           <div class="tilt-card">
-            <div class="tier-badge" style="background:var(--emerald-soft); color:var(--emerald);">ВАЛЮТА Ⓜ</div>
+            <div class="tier-badge" style="background:var(--emerald-soft); color:var(--emerald);">ВАЛЮТА</div>
             <div class="card-title">Валютный Кейс</div>
             <p class="card-text" style="margin-bottom:8px;">Быстрый буст капитала для аукциона <code>/ah</code> и трейдов.</p>
-            <div class="chance-row"><span>5,000 Ⓜ</span><span class="chance-val">50%</span></div>
-            <div class="chance-row"><span>25,000 Ⓜ</span><span class="chance-val">32%</span></div>
-            <div class="chance-row"><span>75,000 Ⓜ</span><span class="chance-val">15%</span></div>
-            <div class="chance-row"><span>Джекпот: 250,000 Ⓜ</span><span class="chance-val jackpot">3%</span></div>
+            <div class="chance-row"><span>5,000 монет</span><span class="chance-val">50%</span></div>
+            <div class="chance-row"><span>25,000 монет</span><span class="chance-val">32%</span></div>
+            <div class="chance-row"><span>75,000 монет</span><span class="chance-val">15%</span></div>
+            <div class="chance-row"><span>Джекпот: 250,000 монет</span><span class="chance-val jackpot">3%</span></div>
           </div>
           <div class="tilt-card">
             <div class="tier-badge" style="background:var(--diamond-soft); color:var(--diamond);">ЭФИР ДЛЯ /SHOP</div>
             <div class="card-title">Эфирный Кейс</div>
             <p class="card-text" style="margin-bottom:8px;">Валюта для покупки сфер, тотемов, оружия, трапок и крыльев без доната.</p>
-            <div class="chance-row"><span>50 🔥 Эфира</span><span class="chance-val">45%</span></div>
-            <div class="chance-row"><span>150 🔥 Эфира</span><span class="chance-val">30%</span></div>
-            <div class="chance-row"><span>300 🔥 Эфира</span><span class="chance-val">15%</span></div>
-            <div class="chance-row"><span>750 🔥 Эфира</span><span class="chance-val">7%</span></div>
-            <div class="chance-row"><span>Джекпот: 1,500 🔥</span><span class="chance-val jackpot">3%</span></div>
+            <div class="chance-row"><span>50 Эфира</span><span class="chance-val">45%</span></div>
+            <div class="chance-row"><span>150 Эфира</span><span class="chance-val">30%</span></div>
+            <div class="chance-row"><span>300 Эфира</span><span class="chance-val">15%</span></div>
+            <div class="chance-row"><span>750 Эфира</span><span class="chance-val">7%</span></div>
+            <div class="chance-row"><span>Джекпот: 1,500 Эфира</span><span class="chance-val jackpot">3%</span></div>
           </div>
           <div class="tilt-card">
             <div class="tier-badge" style="background:var(--purple-soft); color:var(--purple);">РЕЛИКВИИ</div>
@@ -1237,11 +1239,11 @@
             <p class="card-text" style="margin-bottom:8px;">Ключ выдаётся бесплатно за активность на сервере. Внутри — от ресурсов для старта до Эфира и чар-яблок:</p>
             <div class="grid-2" style="gap:10px;">
               <div>
-                <div class="chance-row"><span>Супер-джекпот (Эфир 50 / 50k Ⓜ / 2 чарки / 2 тотема)</span><span class="chance-val jackpot">3%</span></div>
-                <div class="chance-row"><span>Хороший дроп (25 Эфира / 25k Ⓜ / 8 алм. / 2 обломка)</span><span class="chance-val">12%</span></div>
+                <div class="chance-row"><span>Супер-джекпот (Эфир 50 / 50k монет / 2 чарки / 2 тотема)</span><span class="chance-val jackpot">3%</span></div>
+                <div class="chance-row"><span>Хороший дроп (25 Эфира / 25k монет / 8 алм. / 2 обломка)</span><span class="chance-val">12%</span></div>
               </div>
               <div>
-                <div class="chance-row"><span>Валюта (5–10 Эфира и 5k–10k Ⓜ)</span><span class="chance-val">25%</span></div>
+                <div class="chance-row"><span>Валюта (5–10 Эфира и 5k–10k монет)</span><span class="chance-val">25%</span></div>
                 <div class="chance-row"><span>Расходники (стейки, морковь, эндер-жемчуг, обсидиан, опыт)</span><span class="chance-val">60%</span></div>
               </div>
             </div>
@@ -1253,17 +1255,17 @@
       <div id="tab-spheres" class="tab-panel">
         <div class="grid-4">
           <div class="tilt-card">
-            <span class="ether-price">90 🔥 в /shop</span>
+            <span class="ether-price">90 Эфира в /shop</span>
             <div class="card-title" style="color:#f87171;">Обычная Сфера Урона</div>
             <p class="card-text" style="font-size:12.5px; margin-bottom:6px;">Магма-блок • Переплавка: 1 осколок</p>
             <ul class="perk-list">
-              <li>+1.0 Урон, +4.0 HP (+2 ❤)</li>
+              <li>+1.0 Урон, +4.0 HP (+2 сер.)</li>
               <li>Эффект: <strong>Сила I</strong></li>
               <li>Скрести с Сферой Брони → Гибрид</li>
             </ul>
           </div>
           <div class="tilt-card">
-            <span class="ether-price">90 🔥 в /shop</span>
+            <span class="ether-price">90 Эфира в /shop</span>
             <div class="card-title" style="color:var(--amber);">Обычная Сфера Брони</div>
             <p class="card-text" style="font-size:12.5px; margin-bottom:6px;">Лазурит-блок • Переплавка: 1 осколок</p>
             <ul class="perk-list">
@@ -1273,7 +1275,7 @@
             </ul>
           </div>
           <div class="tilt-card" style="border-color:rgba(192,132,252,0.42);">
-            <span class="ether-price">180 🔥 / крафт 30 XP</span>
+            <span class="ether-price">180 Эфира / крафт 30 XP</span>
             <div class="card-title" style="color:var(--purple);">Эпический Гибрид</div>
             <p class="card-text" style="font-size:12.5px; margin-bottom:6px;">Плач. обсидиан • Переплавка: 3 осколка</p>
             <ul class="perk-list">
@@ -1283,28 +1285,28 @@
             </ul>
           </div>
           <div class="tilt-card" style="border-color:rgba(244,63,94,0.48);">
-            <span class="ether-price">360 🔥 / крафт 60 XP</span>
+            <span class="ether-price">360 Эфира / крафт 60 XP</span>
             <div class="card-title" style="color:#fb7185;">Абсолютная Сфера</div>
             <p class="card-text" style="font-size:12.5px; margin-bottom:6px;">Кактус • Переплавка: 10 осколков</p>
             <ul class="perk-list">
-              <li>+1.0 Урон, +8.0 Броня, +8.0 HP (+4 ❤), +100% отбр.</li>
+              <li>+1.0 Урон, +8.0 Броня, +8.0 HP (+4 сер.), +100% отбр.</li>
               <li>Эффекты: <strong>Сила II, Скорость II</strong></li>
               <li><strong>Регенерация I, Сопротивление I</strong></li>
             </ul>
           </div>
 
           <div class="tilt-card">
-            <span class="ether-price">180 🔥 в /shop</span>
+            <span class="ether-price">180 Эфира в /shop</span>
             <div class="card-title" style="color:var(--amber);">Титановой Цитадели</div>
             <p class="card-text" style="font-size:12.5px; margin-bottom:6px;">Обычный амулет (16×16 текстура)</p>
             <ul class="perk-list">
-              <li>+6.0 HP (+3 ❤)</li>
+              <li>+6.0 HP (+3 сер.)</li>
               <li>Сопротивление II, Сытость I*</li>
               <li>Минус: <span style="color:var(--red);">Замедление II</span></li>
             </ul>
           </div>
           <div class="tilt-card">
-            <span class="ether-price">160 🔥 в /shop</span>
+            <span class="ether-price">160 Эфира в /shop</span>
             <div class="card-title" style="color:var(--diamond);">Быстрого Ветра</div>
             <p class="card-text" style="font-size:12.5px; margin-bottom:6px;">Обычный амулет (16×16 текстура)</p>
             <ul class="perk-list">
@@ -1314,21 +1316,21 @@
             </ul>
           </div>
           <div class="tilt-card" style="border-color:rgba(192,132,252,0.42);">
-            <span class="ether-price">340 🔥 / крафт</span>
+            <span class="ether-price">340 Эфира / крафт</span>
             <div class="card-title" style="color:var(--purple);">Тотем Стража Края</div>
             <p class="card-text" style="font-size:12.5px; margin-bottom:6px;">Эпический тотем (16×16)</p>
             <ul class="perk-list">
-              <li>+6.0 HP (+3 ❤)</li>
+              <li>+6.0 HP (+3 сер.)</li>
               <li>Скорость II, Сопротивление II</li>
               <li>Спешка I, Сытость I*, Ноч. зрение</li>
             </ul>
           </div>
           <div class="tilt-card" style="border-color:rgba(244,63,94,0.48);">
-            <span class="ether-price">680 🔥 / крафт</span>
+            <span class="ether-price">680 Эфира / крафт</span>
             <div class="card-title" style="color:#fb7185;">Мифический Владыки</div>
             <p class="card-text" style="font-size:12.5px; margin-bottom:6px;">Высший артефакт (16×16)</p>
             <ul class="perk-list">
-              <li>+10.0 HP (+5 ❤)</li>
+              <li>+10.0 HP (+5 сер.)</li>
               <li>Скорость II, Сопротивление III</li>
               <li>Огнестойкость, Сытость I*, Зрение</li>
             </ul>
@@ -1336,17 +1338,17 @@
         </div>
         <div class="grid-3" style="margin-top:14px;">
           <div class="tilt-card">
-            <span class="ether-price">400 🔥 в /shop</span>
+            <span class="ether-price">400 Эфира в /shop</span>
             <div class="card-title" style="color:var(--diamond);">Крылья Древнего Лорда</div>
             <p class="card-text">Неразрушимая элитра 16×16 с Защитой IV, <strong>+5.0 HP</strong> и <strong>+2.0 Брони</strong> (Сопротивление I).</p>
           </div>
           <div class="tilt-card">
-            <span class="ether-price">350 🔥 в /shop</span>
+            <span class="ether-price">350 Эфира в /shop</span>
             <div class="card-title" style="color:var(--emerald);">PvE Шар Восстановления</div>
             <p class="card-text">Пассивно <strong>Спешка II + Скорость I</strong> в левой руке. Быстро присядь 3 раза (Shift) — починит предмет в правой руке! КД 10 мин.</p>
           </div>
           <div class="tilt-card">
-            <span class="ether-price">120 🔥 в /shop</span>
+            <span class="ether-price">120 Эфира в /shop</span>
             <div class="card-title" style="color:var(--emerald);">Бесконечная Костная Мука</div>
             <p class="card-text">Никогда не тратится! Мгновенно выращивает урожай и деревья (перезарядка 0.5 сек).</p>
           </div>
@@ -1358,45 +1360,45 @@
       <div id="tab-weapons" class="tab-panel">
         <div class="grid-3">
           <div class="tilt-card">
-            <span class="ether-price">450 🔥</span>
+            <span class="ether-price">450 Эфира</span>
             <div class="card-title" style="color:#fb7185;">Меч Утопии</div>
             <p class="card-text">Незерит: Острота VI, Заговор огня II, Починка, Прочность III, Разящий III + <strong>Яд III и Вампиризм III</strong>.</p>
           </div>
           <div class="tilt-card">
-            <span class="ether-price">650 🔥</span>
+            <span class="ether-price">650 Эфира</span>
             <div class="card-title" style="color:var(--amber);">Клинок Фармилы</div>
             <p class="card-text">Незерит: <strong>Добыча VI</strong>, Острота V, Починка, Прочность III, Разящий III — максимум дропа с мобов.</p>
           </div>
           <div class="tilt-card">
-            <span class="ether-price">750 🔥</span>
+            <span class="ether-price">750 Эфира</span>
             <div class="card-title" style="color:var(--diamond);">Бур Утопии</div>
             <p class="card-text">Незерит-кирка: Эффект. VII, Удача V, Починка + <strong>Бульдозер IV, Магнит, Авто-плавка, Опытный IV, Пингер</strong>.</p>
           </div>
           <div class="tilt-card">
-            <span class="ether-price">230 🔥 / шт</span>
+            <span class="ether-price">230 Эфира / шт</span>
             <div class="card-title" style="color:#7dd3fc;">Комплект Шквала</div>
             <p class="card-text">Незеритовая броня <strong>Защита V</strong>, Починка, Прочность III (+ Подв. дыхание III, Невесомость IV, Скорость души III, Проворство III).</p>
           </div>
           <div class="tilt-card">
-            <span class="ether-price">300 🔥</span>
+            <span class="ether-price">300 Эфира</span>
             <div class="card-title" style="color:var(--diamond);">Боевой Трезубец</div>
             <p class="card-text">Верность V, Прочность V, Починка II + кастомные <strong>Возвращение III и Притяжение III</strong>.</p>
           </div>
           <div class="tilt-card">
-            <span class="ether-price">70 🔥</span>
+            <span class="ether-price">70 Эфира</span>
             <div class="card-title">Палочка-давалочка</div>
             <p class="card-text">Фановая палка на <strong>Отдачу V</strong> и Силу III — выбивать врагов в бездну и с платформ.</p>
           </div>
         </div>
-        <h3 class="sub-h" style="font-size:16px;">🧪 Кастомные зелья в <code>/shop</code></h3>
+        <h3 class="sub-h" style="font-size:16px;">Кастомные зелья в <code>/shop</code></h3>
         <div class="ench-chips">
-          <span class="ench-chip">Зелье Флеша <span>120 🔥</span> — Скорость XI, Прыг III, Сила III, Реген II (сплэш)</span>
-          <span class="ench-chip">Вторая жизнь <span>250 🔥</span> — Сопр. VI, Поглощение II, Реген V (на 5 сек спасения!)</span>
-          <span class="ench-chip">АФК-Призрак <span>200 🔥</span> — Невидимость III (30 мин), Сопр. I, Реген I</span>
-          <span class="ench-chip">Токсичный Морок <span>110 🔥</span> — Слепота, Замедл. III, Яд II, Слабость III</span>
-          <span class="ench-chip">БОМБА <span>140 🔥</span> — Иссушение II, Слабость III, Замедл. V, Слепота II, Тошнота</span>
-          <span class="ench-chip">Скорка 3 / Силка 3 <span>120 🔥</span> — 40 сек сплэш</span>
-          <span class="ench-chip">Чар-яблоко / 64 зол. моркови <span>80 / 20 🔥</span></span>
+          <span class="ench-chip">Зелье Флеша <span>120 Эфира</span> — Скорость XI, Прыг III, Сила III, Реген II (сплэш)</span>
+          <span class="ench-chip">Вторая жизнь <span>250 Эфира</span> — Сопр. VI, Поглощение II, Реген V (на 5 сек спасения!)</span>
+          <span class="ench-chip">АФК-Призрак <span>200 Эфира</span> — Невидимость III (30 мин), Сопр. I, Реген I</span>
+          <span class="ench-chip">Токсичный Морок <span>110 Эфира</span> — Слепота, Замедл. III, Яд II, Слабость III</span>
+          <span class="ench-chip">БОМБА <span>140 Эфира</span> — Иссушение II, Слабость III, Замедл. V, Слепота II, Тошнота</span>
+          <span class="ench-chip">Скорка 3 / Силка 3 <span>120 Эфира</span> — 40 сек сплэш</span>
+          <span class="ench-chip">Чар-яблоко / 64 зол. моркови <span>80 / 20 Эфира</span></span>
         </div>
       </div>
 
@@ -1404,20 +1406,20 @@
       <div id="tab-traps" class="tab-panel">
         <div class="grid-3">
           <div class="tilt-card">
-            <span class="ether-price">80 🔥 в /shop</span>
-            <div class="feat-icon amber">☀</div>
+            <span class="ether-price">80 Эфира в /shop</span>
+            <div class="feat-icon amber"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/></svg></div>
             <div class="card-title" style="color:var(--amber);">Летняя Трапка</div>
             <p class="card-text">Активируется ПКМ под себя на <strong>35 секунд</strong> (плачущий обсидиан с окном сверху). Даёт владельцу <strong>Регенерацию II</strong> на 5 сек.</p>
           </div>
           <div class="tilt-card">
-            <span class="ether-price">50 🔥 в /shop</span>
-            <div class="feat-icon red">⚡</div>
+            <span class="ether-price">50 Эфира в /shop</span>
+            <div class="feat-icon red"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
             <div class="card-title" style="color:var(--red);">Трапка Повержения</div>
             <p class="card-text">ПКМ на <strong>30 секунд</strong>. Чернитовая коробка: вешает на врагов внутри <strong>Слабость II и Замедление II</strong>.</p>
           </div>
           <div class="tilt-card">
-            <span class="ether-price">50 🔥 в /shop</span>
-            <div class="feat-icon">💎</div>
+            <span class="ether-price">50 Эфира в /shop</span>
+            <div class="feat-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 3h12l4 6-10 13L2 9z"/></svg></div>
             <div class="card-title" style="color:var(--diamond);">Трапка Победы</div>
             <p class="card-text">ПКМ на <strong>30 секунд</strong>. Обсидиановая клетка: ослепляет всех врагов внутри (<strong>Слепота V</strong>).</p>
           </div>
@@ -1428,17 +1430,17 @@
       <div id="tab-spawners" class="tab-panel">
         <div class="grid-3">
           <div class="tilt-card">
-            <span class="ether-price">330 🔥 — пустой спавнер</span>
-            <div class="card-title">Спавнер + мирные яйца (120 🔥)</div>
+            <span class="ether-price">330 Эфира — пустой спавнер</span>
+            <div class="card-title">Спавнер + мирные яйца (120 Эфира)</div>
             <p class="card-text">Корова, овца, курица, свинья, волк. Можно добыть любой спавнер киркой на Шёлковое касание — шанс сохранения <strong>50/50</strong>.</p>
           </div>
           <div class="tilt-card">
-            <span class="ether-price">240 🔥 за яйцо</span>
+            <span class="ether-price">240 Эфира за яйцо</span>
             <div class="card-title">Боевые мобы</div>
             <p class="card-text">Скелет, крипер, зомби, паук, ведьма — идеально для ферм пороха, стрел, опыта и редстоуна.</p>
           </div>
           <div class="tilt-card">
-            <span class="ether-price">480 🔥 за яйцо</span>
+            <span class="ether-price">480 Эфира за яйцо</span>
             <div class="card-title">Редкие и эндгейм-яйца</div>
             <p class="card-text">Разбойник, поборник, железный голем, житель, шалкер. Напоминание: <strong>максимум 4 спавнера на один чанк!</strong></p>
           </div>
@@ -1477,7 +1479,7 @@
         <div class="tilt-card stagger-item">
           <span class="cmd-pill green">/seller</span>
           <div class="card-title">Скупщик</div>
-          <p class="card-text">Быстрая продажа руд, ферм, незера и дропа с мобов за монеты (Ⓜ).</p>
+          <p class="card-text">Быстрая продажа руд, ферм, незера и дропа с мобов за монеты.</p>
         </div>
         <div class="tilt-card stagger-item">
           <span class="cmd-pill">/ah • /shop</span>
@@ -1631,7 +1633,7 @@
         title: 'Старт и развитие без доната (0 ₽)',
         html: `<p>Пока донат вообще на паузе — и даже когда откроется, вся топ-экипировка доступна игровым путём:</p>
         <ul>
-          <li><strong>Эфир (🔥):</strong> падает в Эфирном и Еженедельном кейсах, тратится в <code>/shop</code>.</li>
+          <li><strong>Эфир:</strong> падает в Эфирном и Еженедельном кейсах, тратится в <code>/shop</code>.</li>
           <li><strong>Привилегии:</strong> Донат-Кейс даёт Terria (70%), Mindery (20%) и Factoria (10%) на 30 дней.</li>
           <li><strong>Ресурсы и деньги:</strong> Скупщик <code>/seller</code>, аукцион <code>/ah</code> и кастомные аирдропы.</li>
         </ul>`
@@ -1682,10 +1684,10 @@
         </ul>`
       },
       'economy-info': {
-        title: 'Экономика: Монеты (Ⓜ) и Эфир (🔥)',
+        title: 'Экономика: Монеты и Эфир',
         html: `<ul>
-          <li><strong>Монеты (Ⓜ):</strong> основной заработок через Скупщика <code>/seller</code> (руды, фермы, дерево, незер, дроп с мобов) и торговлю с игроками на аукционе <code>/ah</code>.</li>
-          <li><strong>Эфир (🔥):</strong> особая валюта для магазина <code>/shop</code> — там лежат сферы, тотемы, крылья, трапки, оружие, зелья, спавнеры и яйца призыва. Добывается в Эфирных/Еженедельных кейсах и обменах.</li>
+          <li><strong>Монеты:</strong> основной заработок через Скупщика <code>/seller</code> (руды, фермы, дерево, незер, дроп с мобов) и торговлю с игроками на аукционе <code>/ah</code>.</li>
+          <li><strong>Эфир:</strong> особая валюта для магазина <code>/shop</code> — там лежат сферы, тотемы, крылья, трапки, оружие, зелья, спавнеры и яйца призыва. Добывается в Эфирных/Еженедельных кейсах и обменах.</li>
         </ul>`
       },
       'protect-info': {
@@ -1736,7 +1738,7 @@
           <li>Цветной чат (<code>&amp;a</code>, <code>&amp;b</code>, <code>&amp;c</code>...) и <strong>4 точки дома</strong>.</li>
           <li><strong>/kit terria (раз в 3 дня):</strong> алмазная броня Защ II Прочн II (Невесомость III), щит Прочн II, алмазный меч Остр III Заг. огня I, кирка Эфф III Удача I, топор Эфф III, арбалет Пронз II Перезар II, <strong>1 тотем</strong>, 12 зол. яблок, 8 жемчужин, 16 паутины, 8 хорусов, 32 стрелы, 64 стейка, 32 опыта, 3 бафф-зелья.</li>
         </ul>
-        <div class="m-note">⏸ Приём донатов сейчас временно приостановлен. Получить TERRIA на 30 дней можно в игре из <strong>Донат-Кейса</strong> (шанс 70%).</div>`
+        <div class="m-note">Приём донатов сейчас временно приостановлен. Получить TERRIA на 30 дней можно в игре из <strong>Донат-Кейса</strong> (шанс 70%).</div>`
       },
       'rank-mindery': {
         title: 'MINDERY — 169 ₽ (ориентировочно)',
@@ -1747,7 +1749,7 @@
           <li>Форматирование чата (<code>&amp;l</code>, <code>&amp;o</code>, <code>&amp;k</code>...) и <strong>6 точек дома</strong>.</li>
           <li><strong>/kit mindery (раз в 3 дня):</strong> фулл <strong>незерит Защ III Прочн III</strong> (Невесомость IV), щит Прочн III, незерит-меч Остр IV Заг. огня II, кирка Эфф IV Удача II, топор Эфф IV, арбалет Пронз III Перезар III, <strong>2 тотема</strong>, 24 зол. яблока, 12 жемчужин, 32 паутины, 16 хорусов, 64 стрелы, 64 стейка, 64 опыта, 9 сплэш-зелий (Сила/Исцел/Реген/Скорость/Огнест).</li>
         </ul>
-        <div class="m-note">⏸ Приём донатов сейчас временно приостановлен. Получить MINDERY на 30 дней можно в игре из <strong>Донат-Кейса</strong> (шанс 20%).</div>`
+        <div class="m-note">Приём донатов сейчас временно приостановлен. Получить MINDERY на 30 дней можно в игре из <strong>Донат-Кейса</strong> (шанс 20%).</div>`
       },
       'rank-factoria': {
         title: 'FACTORIA — 319 ₽ (ориентировочно)',
@@ -1758,7 +1760,7 @@
           <li>Вход на заполненный сервер и <strong>9 точек дома</strong>.</li>
           <li><strong>/kit factoria (раз в 3 дня):</strong> фулл незерит <strong>Защ IV + Починка + Прочн III</strong>, щит с Починкой, незерит-меч Остр V Добыча III Починка, кирка Эфф V Удача III Починка, топор Эфф V Остр V Починка, арбалет Тройной + Починка, лук Сила V Огонь Бесконечность Отдача II, <strong>3 тотема, 2 чар-яблока</strong>, 32 зол. яблока, 16 жемчужин, 64 паутины, 32 хоруса, 128 опыта, 15 сплэш-зелий (включая Черепашью мощь!).</li>
         </ul>
-        <div class="m-note">⏸ Приём донатов сейчас временно приостановлен. Получить FACTORIA на 30 дней можно в игре из <strong>Донат-Кейса</strong> (шанс 10%).</div>`
+        <div class="m-note">Приём донатов сейчас временно приостановлен. Получить FACTORIA на 30 дней можно в игре из <strong>Донат-Кейса</strong> (шанс 10%).</div>`
       }
     };
 
