@@ -338,8 +338,8 @@
     }
     .why-buy strong { color: var(--emerald); }
     .perk-list { list-style: none; display: flex; flex-direction: column; gap: 6px; font-size: 13px; color: var(--dim); }
-    .perk-list li { display: flex; align-items: flex-start; gap: 7px; line-height: 1.4; }
-    .perk-list li::before { content: "▪"; color: var(--emerald); font-size: 13px; line-height: 1.2; flex-shrink: 0; }
+    .perk-list li { display: block; position: relative; padding-left: 14px; line-height: 1.48; word-wrap: break-word; overflow-wrap: anywhere; }
+    .perk-list li::before { content: "▪"; color: var(--emerald); position: absolute; left: 0; top: 0; font-size: 13px; line-height: 1.4; }
     .perk-list.neg li::before { content: "▪"; color: var(--red); }
     .perk-list code {
       color: #e2e8f0; background: rgba(255,255,255,0.07); padding: 1px 5px; border-radius: 4px;
@@ -366,15 +366,16 @@
     }
     .donate-pause-text { font-size: 13.2px; color: #fecdd3; line-height: 1.48; }
     .donate-card-wrap { position: relative; }
-    .donate-card-wrap .tilt-card { height: 100%; display: flex; flex-direction: column; }
+    .donate-card-wrap .tilt-card { height: 100%; display: flex; flex-direction: column; padding-top: 20px; }
+    .donate-card-wrap .tier-badge { max-width: calc(100% - 148px); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
     .donate-stamp-overlay {
       position: absolute; top: 14px; right: 12px; z-index: 4; pointer-events: none;
       background: rgba(244,63,94,0.92); color: #fff;
-      font-size: 10px; font-weight: 900; letter-spacing: 0.06em; text-transform: uppercase;
-      padding: 5px 9px; border-radius: 6px;
+      font-size: 9.5px; font-weight: 900; letter-spacing: 0.05em; text-transform: uppercase;
+      padding: 5px 8px; border-radius: 6px;
       border: 1px solid rgba(255,255,255,0.35);
       box-shadow: 0 6px 16px rgba(0,0,0,0.45);
-      transform: rotate(3deg);
+      transform: rotate(2.5deg);
     }
     .donate-ribbon-bar {
       position: absolute; left: 0; right: 0; top: 0; height: 4px; z-index: 3; pointer-events: none;
@@ -401,7 +402,7 @@
       font-weight: 900; letter-spacing: 0.04em;
     }
     .mc-factoria {
-      background: linear-gradient(90deg, #9d4edd, #3656FF, #4CC9F0, #A0E5FF);
+      background: linear-gradient(90deg, #b87aff, #6b9bff, #4CC9F0, #A0E5FF);
       -webkit-background-clip: text; background-clip: text; color: transparent;
       font-weight: 900; letter-spacing: 0.04em;
     }
@@ -837,7 +838,7 @@
           <div class="craft-row">
             <div class="craft-grid">
               <div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div>
-              <div class="slot" title="Ведро воды">🪣</div><div class="slot" title="Булыжник">🪨</div><div class="slot" title="Ведро лавы">🌋</div>
+              <div class="slot" title="Ведро воды">💧</div><div class="slot" title="Булыжник">🔲</div><div class="slot" title="Ведро лавы">🌋</div>
               <div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div>
             </div>
             <div class="craft-arrow">➜</div>
@@ -855,7 +856,7 @@
           <div class="craft-row">
             <div class="craft-grid">
               <div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div>
-              <div class="slot" title="Обсидиан">⬛</div><div class="slot" title="Ведро воды">🪣</div><div class="slot empty"></div>
+              <div class="slot" title="Обсидиан">⬛</div><div class="slot" title="Ведро воды">💧</div><div class="slot empty"></div>
               <div class="slot empty"></div><div class="slot empty"></div><div class="slot empty"></div>
             </div>
             <div class="craft-arrow">➜</div>
@@ -1100,7 +1101,7 @@
         <button class="tab-btn" onclick="switchTab(this, 'tab-cases')">🎁 Кейсы (5)</button>
         <button class="tab-btn" onclick="switchTab(this, 'tab-spheres')">🔮 Сферы и Тотемы</button>
         <button class="tab-btn" onclick="switchTab(this, 'tab-weapons')">⚔ Оружие и Зелья</button>
-        <button class="tab-btn" onclick="switchTab(this, 'tab-traps')">🪤 Трапки</button>
+        <button class="tab-btn" onclick="switchTab(this, 'tab-traps')">⚡ Трапки</button>
         <button class="tab-btn" onclick="switchTab(this, 'tab-spawners')">🥚 Спавнеры</button>
       </div>
 
@@ -1121,7 +1122,7 @@
             <div class="donate-stamp-overlay">Пока не принимаются</div>
             <div class="tilt-card clickable" data-tilt style="border-color: rgba(252,211,102,0.42); border-bottom-color: #BF7C3A;" data-detail="rank-terria">
               <div class="donate-ribbon-bar"></div>
-              <span class="tier-badge" style="background: rgba(252,211,102,0.16); color: #FCD366; border: 1px solid rgba(252,211,102,0.35);">СТАРТ • ЛУЧШЕ ЧЕМ ДЕФОЛТ</span>
+              <span class="tier-badge" style="background: rgba(252,211,102,0.16); color: #FCD366; border: 1px solid rgba(252,211,102,0.35);">СТАРТ</span>
               <div class="card-title mc-terria" style="font-size:21px;">TERRIA</div>
               <div class="price-tag">99 ₽ <span>/ ориентировочная цена</span></div>
               <div class="why-buy"><strong>Зачем брать:</strong> убирает всю стартовую рутину — не ищешь верстак и еду, видишь игроков рядом через радар, телепортируешься ближе к замесам и забираешь алмазный PvP-кит каждые 3 дня.</div>
@@ -1145,7 +1146,7 @@
             <div class="donate-stamp-overlay">Пока не принимаются</div>
             <div class="tilt-card clickable" data-tilt style="border-color: rgba(72,202,228,0.46); border-bottom-color: #2a9d8f;" data-detail="rank-mindery">
               <div class="donate-ribbon-bar"></div>
-              <span class="tier-badge" style="background: rgba(72,202,228,0.16); color: #48cae4; border: 1px solid rgba(72,202,228,0.38);">ОПТИМАЛЬНЫЙ ВЫБОР</span>
+              <span class="tier-badge" style="background: rgba(72,202,228,0.16); color: #48cae4; border: 1px solid rgba(72,202,228,0.38);">ОПТИМУМ</span>
               <div class="card-title mc-mindery" style="font-size:21px;">MINDERY</div>
               <div class="price-tag">169 ₽ <span>/ ориентировочная цена</span></div>
               <div class="why-buy"><strong>Зачем брать:</strong> лучший баланс цены и комфорта для активного PvP и грифа. Личный эндер-сундук в рейде спасает лут, <code>/heal</code> экономит еду/зелья, а <strong>незеритовый кит</strong> позволяет сразу выходить в бой!</div>
@@ -1168,7 +1169,7 @@
             <div class="donate-stamp-overlay">Пока не принимаются</div>
             <div class="tilt-card clickable" data-tilt style="border-color: rgba(76,201,240,0.52); border-bottom-color: #7209B7;" data-detail="rank-factoria">
               <div class="donate-ribbon-bar"></div>
-              <span class="tier-badge" style="background: rgba(114,9,183,0.25); color: #A0E5FF; border: 1px solid rgba(76,201,240,0.45);">МАКСИМУМ • ВСЕ 4 КИТА</span>
+              <span class="tier-badge" style="background: rgba(114,9,183,0.25); color: #A0E5FF; border: 1px solid rgba(76,201,240,0.45);">МАКСИМУМ</span>
               <div class="card-title mc-factoria" style="font-size:21px;">FACTORIA</div>
               <div class="price-tag">319 ₽ <span>/ ориентировочная цена</span></div>
               <div class="why-buy"><strong>Зачем брать:</strong> полный максимум комфорта: полёт <code>/fly</code> для стройки баз и ферм, мгновенная починка всего инвентаря <code>/repair all</code> (экономит часы у фермы опыта!), вход на полный сервер и самый жирный незерит-кит с чар-яблоками.</div>
@@ -1789,6 +1790,19 @@
         item.style.transitionDelay = (idx * 65) + 'ms';
       });
     });
+    const revealSections = Array.from(document.querySelectorAll('.reveal'));
+    function revealInView() {
+      revealSections.forEach(sec => {
+        if (sec.classList.contains('visible')) return;
+        const r = sec.getBoundingClientRect();
+        if (r.top < window.innerHeight + 120) {
+          sec.classList.add('visible');
+          sec.querySelectorAll('.stagger-item').forEach((item, idx) => {
+            setTimeout(() => item.classList.add('tilt-ready'), 520 + idx * 65);
+          });
+        }
+      });
+    }
     const io = new IntersectionObserver((entries) => {
       entries.forEach(e => {
         if (e.isIntersecting) {
@@ -1798,8 +1812,11 @@
           });
         }
       });
-    }, { threshold: 0.06 });
-    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+    }, { threshold: 0.01 });
+    revealSections.forEach(el => io.observe(el));
+    window.addEventListener('scroll', revealInView, { passive: true });
+    window.addEventListener('hashchange', () => setTimeout(revealInView, 120));
+    setTimeout(revealInView, 150);
 
     if (window.matchMedia('(hover: hover)').matches) {
       document.querySelectorAll('[data-tilt]').forEach(card => {
