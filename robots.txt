@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://utopiachat.alwaysdata.net/ytopiacraft/sitemap.xml
